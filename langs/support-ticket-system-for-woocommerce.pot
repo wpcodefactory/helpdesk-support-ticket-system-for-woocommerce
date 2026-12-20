@@ -1,16 +1,43 @@
 # Copyright (C) 2026 WPFactory
-# This file is distributed under the GPLv3.
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center\n"
+"Project-Id-Version: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center 3.1.1\n"
 "Report-Msgid-Bugs-To: https://wpfactory.com/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T14:05:06+00:00\n"
+"POT-Creation-Date: 2026-12-20T11:58:46+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: support-ticket-system-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: support-ticket-system-for-woocommerce.php
+msgid "AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: support-ticket-system-for-woocommerce.php
+msgid "https://wpfactory.com/item/helpdesk-support-ticketing-system-for-woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: support-ticket-system-for-woocommerce.php
+msgid "Customer support for WooCommerce: tickets from My Account and orders, a team inbox with order details, help center and self-hosted live chat."
+msgstr ""
+
+#. Author of the plugin
+#: support-ticket-system-for-woocommerce.php
+msgid "WPFactory"
+msgstr ""
+
+#. Author URI of the plugin
+#: support-ticket-system-for-woocommerce.php
+msgid "https://wpfactory.com"
+msgstr ""
 
 #: includes/class-wpfactory-wc-sts-admin.php:152
 #: includes/class-wpfactory-wc-sts-inbox.php:622
@@ -149,6 +176,7 @@ msgstr ""
 
 #. translators: %s: name of the default assignee.
 #: includes/class-wpfactory-wc-sts-admin.php:331
+#, php-format
 msgid "Default assignee (%s)"
 msgstr ""
 
@@ -213,16 +241,19 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-admin.php:503
 #: includes/class-wpfactory-wc-sts-customer.php:336
 #: includes/class-wpfactory-wc-sts-inc.php:1593
+#, php-format
 msgid "%s ago"
 msgstr ""
 
 #. translators: %s: time since the reply, e.g. "2 hours ago".
 #: includes/class-wpfactory-wc-sts-admin.php:506
+#, php-format
 msgid "Store replied %s"
 msgstr ""
 
 #. translators: %s: time since the message, e.g. "2 hours ago".
 #: includes/class-wpfactory-wc-sts-admin.php:509
+#, php-format
 msgid "Customer wrote %s, awaiting reply"
 msgstr ""
 
@@ -232,6 +263,7 @@ msgstr ""
 
 #. translators: %s: taxonomy name, e.g. "Status".
 #: includes/class-wpfactory-wc-sts-admin.php:540
+#, php-format
 msgid "All: %s"
 msgstr ""
 
@@ -247,7 +279,6 @@ msgstr ""
 msgid "Assign tickets with this subject to"
 msgstr ""
 
-#. translators: %s: number of saved replies.
 #: includes/class-wpfactory-wc-sts-canned.php:69
 #: includes/class-wpfactory-wc-sts-ui.php:156
 #: includes/class-wpfactory-wc-sts-ui.php:955
@@ -409,6 +440,7 @@ msgstr ""
 
 #. translators: %s: article titles.
 #: includes/class-wpfactory-wc-sts-chatbot.php:269
+#, php-format
 msgid "AI assistant answered in the chat using: %s"
 msgstr ""
 
@@ -418,6 +450,7 @@ msgstr ""
 
 #. translators: %s: reason.
 #: includes/class-wpfactory-wc-sts-chatbot.php:296
+#, php-format
 msgid "AI assistant handed this chat to the team: %s"
 msgstr ""
 
@@ -438,6 +471,7 @@ msgstr ""
 
 #. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-credits.php:126
+#, php-format
 msgid "Draft, improve, summarize and translate replies with AI. Create a free WPFactory AI account and get %d free credits a month (about one credit per draft)."
 msgstr ""
 
@@ -499,6 +533,7 @@ msgstr ""
 
 #. translators: %s: number of credits.
 #: includes/class-wpfactory-wc-sts-credits.php:317
+#, php-format
 msgid "%s credit"
 msgid_plural "%s credits"
 msgstr[0] ""
@@ -512,11 +547,13 @@ msgstr ""
 
 #. translators: %s: address of the AI Credits screen.
 #: includes/class-wpfactory-wc-sts-credits.php:338
+#, php-format
 msgid "Connect this site to WPFactory AI first: %s"
 msgstr ""
 
 #. translators: 1: credits needed, 2: credits left, 3: address of the AI Credits screen.
 #: includes/class-wpfactory-wc-sts-credits.php:360
+#, php-format
 msgid "Not enough AI credits: this needs about %1$d and %2$d are left. Buy credits: %3$s"
 msgstr ""
 
@@ -568,20 +605,20 @@ msgstr ""
 
 #. translators: %s: number of credits, for example "95 credits".
 #: includes/class-wpfactory-wc-sts-credits.php:500
+#, php-format
 msgid "%s left. Nothing to set up."
 msgstr ""
 
 #. translators: %d: free credits a month.
 #: includes/class-wpfactory-wc-sts-credits.php:500
+#, php-format
 msgid "Free account with %d free credits a month. Nothing else to set up."
 msgstr ""
 
-#. translators: %d: free credits a month.
 #: includes/class-wpfactory-wc-sts-credits.php:502
 msgid "AI is on with WPFactory AI credits."
 msgstr ""
 
-#. translators: %d: free credits a month.
 #: includes/class-wpfactory-wc-sts-credits.php:502
 msgid "Turn AI off"
 msgstr ""
@@ -617,6 +654,7 @@ msgstr ""
 
 #. translators: %s: number of credits, for example "95 credits".
 #: includes/class-wpfactory-wc-sts-credits.php:526
+#, php-format
 msgid "Credits left: %s"
 msgstr ""
 
@@ -640,6 +678,7 @@ msgstr ""
 
 #. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-credits.php:561
+#, php-format
 msgid "Create a free WPFactory AI account with your email address (we send you a 6-digit code) and this site is connected. Each account gets %d free credits a month for Helpdesk on a live site (https); buy more when you need them (1 credit = 1 cent). Test and local sites can use bought credits."
 msgstr ""
 
@@ -657,6 +696,7 @@ msgstr ""
 
 #. translators: %s: number of credits.
 #: includes/class-wpfactory-wc-sts-credits.php:576
+#, php-format
 msgid "Connected: %s credit available."
 msgid_plural "Connected: %s credits available."
 msgstr[0] ""
@@ -677,6 +717,7 @@ msgstr ""
 
 #. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-credits.php:605
+#, php-format
 msgid "Included in the free plugin. A free WPFactory AI account gets %d credits a month on a live site, about one credit per draft."
 msgstr ""
 
@@ -688,6 +729,7 @@ msgstr ""
 #. translators: %s: number of credits, for example "95 credits".
 #: includes/class-wpfactory-wc-sts-credits.php:626
 #: includes/class-wpfactory-wc-sts-inbox.php:169
+#, php-format
 msgid "AI: %s"
 msgstr ""
 
@@ -714,6 +756,7 @@ msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-customer.php:86
+#, php-format
 msgid "Log in to see your request #%s. You will go straight back to it."
 msgstr ""
 
@@ -767,6 +810,7 @@ msgstr ""
 
 #. translators: 1: order number, 2: date, 3: number of items, 4: order total.
 #: includes/class-wpfactory-wc-sts-customer.php:395
+#, php-format
 msgid "Order #%1$s, %2$s, %3$d item, %4$s"
 msgid_plural "Order #%1$s, %2$s, %3$d items, %4$s"
 msgstr[0] ""
@@ -774,6 +818,7 @@ msgstr[1] ""
 
 #. translators: %s: order number.
 #: includes/class-wpfactory-wc-sts-customer.php:444
+#, php-format
 msgid "Which items of order #%s? (optional)"
 msgstr ""
 
@@ -787,6 +832,7 @@ msgstr ""
 
 #. translators: %s: store name.
 #: includes/class-wpfactory-wc-sts-customer.php:595
+#, php-format
 msgid "%s Support"
 msgstr ""
 
@@ -807,23 +853,27 @@ msgstr ""
 
 #. translators: 1: days, 2: hours. Short units.
 #: includes/class-wpfactory-wc-sts-dashboard.php:97
+#, php-format
 msgid "%1$dd %2$dh"
 msgstr ""
 
 #. translators: %d: days.
 #: includes/class-wpfactory-wc-sts-dashboard.php:97
 #: includes/class-wpfactory-wc-sts-inbox.php:507
+#, php-format
 msgid "%dd"
 msgstr ""
 
 #. translators: 1: hours, 2: minutes. Short units.
 #: includes/class-wpfactory-wc-sts-dashboard.php:101
+#, php-format
 msgid "%1$dh %2$dm"
 msgstr ""
 
 #. translators: %d: hours.
 #: includes/class-wpfactory-wc-sts-dashboard.php:101
 #: includes/class-wpfactory-wc-sts-inbox.php:503
+#, php-format
 msgid "%dh"
 msgstr ""
 
@@ -831,6 +881,7 @@ msgstr ""
 #. translators: %d: minutes.
 #: includes/class-wpfactory-wc-sts-dashboard.php:104
 #: includes/class-wpfactory-wc-sts-inbox.php:499
+#, php-format
 msgid "%dm"
 msgstr ""
 
@@ -869,6 +920,7 @@ msgstr ""
 
 #. translators: %s: view name, e.g. "Needs reply".
 #: includes/class-wpfactory-wc-sts-dashboard.php:246
+#, php-format
 msgid "Open %s"
 msgstr ""
 
@@ -908,12 +960,14 @@ msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-dashboard.php:309
+#, php-format
 msgid "Reply to ticket #%s"
 msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-dashboard.php:309
 #: includes/class-wpfactory-wc-sts-inbox.php:1432
+#: includes/class-wpfactory-wc-sts-upgrade.php:222
 msgid "Reply"
 msgstr ""
 
@@ -923,6 +977,7 @@ msgstr ""
 
 #. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-dashboard.php:327
+#, php-format
 msgid "Draft replies, improve your wording, summarize long tickets, translate messages and answer live chats from your help articles. A free WPFactory AI account gets %d credits a month."
 msgstr ""
 
@@ -952,18 +1007,19 @@ msgstr ""
 
 #. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-dashboard.php:350
+#, php-format
 msgid "%s new ticket"
 msgid_plural "%s new tickets"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-dashboard.php:351
 msgid "New tickets per day, last 14 days"
 msgstr ""
 
 #. translators: 1: date, 2: number of tickets.
 #: includes/class-wpfactory-wc-sts-dashboard.php:355
+#, php-format
 msgid "%1$s: %2$s ticket"
 msgid_plural "%1$s: %2$s tickets"
 msgstr[0] ""
@@ -981,11 +1037,13 @@ msgstr ""
 
 #. translators: %s: duration, e.g. "2h 10m".
 #: includes/class-wpfactory-wc-sts-dashboard.php:378
+#, php-format
 msgid "Median first reply in the last 7 days: %s."
 msgstr ""
 
 #. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-dashboard.php:383
+#, php-format
 msgid "%s ticket has nobody assigned."
 msgid_plural "%s tickets have nobody assigned."
 msgstr[0] ""
@@ -1000,6 +1058,7 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-dashboard.php:386
 #: includes/class-wpfactory-wc-sts-inbox.php:661
 #: includes/class-wpfactory-wc-sts-ui.php:506
+#, php-format
 msgid "%s ticket needs a reply"
 msgid_plural "%s tickets need a reply"
 msgstr[0] ""
@@ -1011,7 +1070,6 @@ msgstr[1] ""
 msgid "No tickets need a reply"
 msgstr ""
 
-#. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-dashboard.php:387
 msgid "Open inbox"
 msgstr ""
@@ -1039,6 +1097,7 @@ msgstr ""
 
 #. translators: %s: first name, or "there".
 #: includes/class-wpfactory-wc-sts-emails.php:254
+#, php-format
 msgid "Hi %s,"
 msgstr ""
 
@@ -1052,11 +1111,13 @@ msgstr ""
 #: templates/guest-tickets.php:43
 #: templates/ticket-list.php:52
 #: templates/ticket-view.php:31
+#, php-format
 msgid "Ticket #%s"
 msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-emails.php:263
+#, php-format
 msgid "Request #%s"
 msgstr ""
 
@@ -1074,31 +1135,37 @@ msgstr ""
 
 #. translators: %s: status name.
 #: includes/class-wpfactory-wc-sts-emails.php:344
+#, php-format
 msgid "Your request is now: %s."
 msgstr ""
 
 #. translators: 1: ticket number, 2: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:370
+#, php-format
 msgid "New ticket #%1$s: %2$s"
 msgstr ""
 
 #. translators: 1: ticket number, 2: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:387
+#, php-format
 msgid "We received your request #%1$s: %2$s"
 msgstr ""
 
 #. translators: %s: store name.
 #: includes/class-wpfactory-wc-sts-emails.php:401
+#, php-format
 msgid "Thank you for contacting %s. We received your request and will reply by email."
 msgstr ""
 
 #. translators: 1: store name, 2: ticket number, 3: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:426
+#, php-format
 msgid "A message from %1$s - #%2$s %3$s"
 msgstr ""
 
 #. translators: %s: store name.
 #: includes/class-wpfactory-wc-sts-emails.php:432
+#, php-format
 msgid "%s sent you a message about your request."
 msgstr ""
 
@@ -1120,6 +1187,7 @@ msgstr ""
 
 #. translators: 1: ticket number, 2: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:489
+#, php-format
 msgid "New reply on your request #%1$s: %2$s"
 msgstr ""
 
@@ -1129,21 +1197,25 @@ msgstr ""
 
 #. translators: 1: store name, 2: ticket number, 3: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:528
+#, php-format
 msgid "Ticket updated on %1$s - #%2$s %3$s"
 msgstr ""
 
 #. translators: %s: staff name.
 #: includes/class-wpfactory-wc-sts-emails.php:534
+#, php-format
 msgid "%s replied to the customer:"
 msgstr ""
 
 #. translators: 1: ticket number, 2: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:548
+#, php-format
 msgid "New reply on ticket #%1$s: %2$s"
 msgstr ""
 
 #. translators: 1: ticket number, 2: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:564
+#, php-format
 msgid "We received your reply on request #%1$s: %2$s"
 msgstr ""
 
@@ -1153,11 +1225,13 @@ msgstr ""
 
 #. translators: 1: ticket number, 2: ticket title.
 #: includes/class-wpfactory-wc-sts-emails.php:647
+#, php-format
 msgid "Your request #%1$s is closed: %2$s"
 msgstr ""
 
 #. translators: 1: ticket number, 2: new status.
 #: includes/class-wpfactory-wc-sts-emails.php:649
+#, php-format
 msgid "Update on your request #%1$s: %2$s"
 msgstr ""
 
@@ -1183,6 +1257,7 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-inbox.php:1013
 #: templates/order-tracking.php:21
 #: templates/ticket-list.php:55
+#, php-format
 msgid "Order #%s"
 msgstr ""
 
@@ -1196,15 +1271,16 @@ msgstr ""
 
 #. translators: 1: email address, 2: plugin or filter name.
 #: includes/class-wpfactory-wc-sts-emails.php:858
+#, php-format
 msgid "Sender address: %1$s (set by %2$s)"
 msgstr ""
 
 #. translators: %s: email address.
 #: includes/class-wpfactory-wc-sts-emails.php:860
+#, php-format
 msgid "Sender address: %s"
 msgstr ""
 
-#. translators: %s: email address.
 #: includes/class-wpfactory-wc-sts-emails.php:861
 msgid "Enter a valid store email address."
 msgstr ""
@@ -1231,10 +1307,10 @@ msgstr ""
 
 #. translators: %s: time since the test, e.g. "2 hours".
 #: includes/class-wpfactory-wc-sts-emails.php:878
+#, php-format
 msgid "Last test email: %s ago"
 msgstr ""
 
-#. translators: %s: time since the test, e.g. "2 hours".
 #: includes/class-wpfactory-wc-sts-emails.php:879
 msgid "Send a test email and check it arrives (also in the spam folder)."
 msgstr ""
@@ -1249,6 +1325,7 @@ msgstr ""
 
 #. translators: %d: number of late tasks.
 #: includes/class-wpfactory-wc-sts-emails.php:894
+#, php-format
 msgid "%d scheduled task is more than 15 minutes late"
 msgid_plural "%d scheduled tasks are more than 15 minutes late"
 msgstr[0] ""
@@ -1264,20 +1341,20 @@ msgstr ""
 
 #. translators: 1: time since the error, 2: error message.
 #: includes/class-wpfactory-wc-sts-emails.php:903
+#, php-format
 msgid "A ticket email failed %1$s ago: %2$s"
 msgstr ""
 
-#. translators: 1: time since the error, 2: error message.
 #: includes/class-wpfactory-wc-sts-emails.php:904
 msgid "Check your SMTP plugin's log, then send a test email."
 msgstr ""
 
 #. translators: 1: checks passed, 2: checks in total.
 #: includes/class-wpfactory-wc-sts-emails.php:919
+#, php-format
 msgid "%1$d of %2$d checks passed, checked just now"
 msgstr ""
 
-#. translators: 1: checks passed, 2: checks in total.
 #: includes/class-wpfactory-wc-sts-emails.php:920
 msgid "Email health"
 msgstr ""
@@ -1297,6 +1374,7 @@ msgstr ""
 
 #. translators: %s: store name.
 #: includes/class-wpfactory-wc-sts-emails.php:947
+#, php-format
 msgid "Test email from %s support tickets"
 msgstr ""
 
@@ -1306,11 +1384,13 @@ msgstr ""
 
 #. translators: %s: email address.
 #: includes/class-wpfactory-wc-sts-emails.php:992
+#, php-format
 msgid "Test email sent to %s. If it does not arrive in a few minutes, check the spam folder and your SMTP plugin."
 msgstr ""
 
 #. translators: 1: email address, 2: error message.
 #: includes/class-wpfactory-wc-sts-emails.php:995
+#, php-format
 msgid "The test email to %1$s was not sent. %2$s"
 msgstr ""
 
@@ -1321,11 +1401,13 @@ msgstr ""
 
 #. translators: %s: email address.
 #: includes/class-wpfactory-wc-sts-emails.php:999
+#, php-format
 msgid "Sent from %s."
 msgstr ""
 
 #. translators: %s: plugin name.
 #: includes/class-wpfactory-wc-sts-emails.php:999
+#, php-format
 msgid "Set by %s."
 msgstr ""
 
@@ -1346,6 +1428,7 @@ msgstr ""
 
 #. translators: %s: field label.
 #: includes/class-wpfactory-wc-sts-fields.php:358
+#, php-format
 msgid "Please fill in \"%s\"."
 msgstr ""
 
@@ -1355,10 +1438,10 @@ msgstr ""
 
 #. translators: %s: file name.
 #: includes/class-wpfactory-wc-sts-fields.php:433
+#, php-format
 msgid "%s (with the files of this ticket)"
 msgstr ""
 
-#. translators: %s: file name.
 #: includes/class-wpfactory-wc-sts-fields.php:434
 msgid "File removed"
 msgstr ""
@@ -1415,10 +1498,10 @@ msgstr ""
 
 #. translators: %d: row number.
 #: includes/class-wpfactory-wc-sts-fields.php:499
+#, php-format
 msgid "Label of field %d"
 msgstr ""
 
-#. translators: %d: row number.
 #: includes/class-wpfactory-wc-sts-fields.php:500
 msgid "New field"
 msgstr ""
@@ -1458,30 +1541,35 @@ msgstr ""
 
 #. translators: 1: number of files, 2: file types, 3: maximum size.
 #: includes/class-wpfactory-wc-sts-files.php:139
+#, php-format
 msgid "Up to %1$d files: %2$s, %3$s each at most."
 msgstr ""
 
 #. translators: %d: maximum number of files.
 #: includes/class-wpfactory-wc-sts-files.php:191
 #: includes/class-wpfactory-wc-sts-files.php:271
+#, php-format
 msgid "Only %d files can be attached; the others were not saved."
 msgstr ""
 
 #. translators: %s: file name.
 #: includes/class-wpfactory-wc-sts-files.php:197
 #: includes/class-wpfactory-wc-sts-files.php:277
+#, php-format
 msgid "%s: this file type is not allowed."
 msgstr ""
 
 #. translators: 1: file name, 2: maximum size.
 #: includes/class-wpfactory-wc-sts-files.php:202
 #: includes/class-wpfactory-wc-sts-files.php:282
+#, php-format
 msgid "%1$s is larger than %2$s."
 msgstr ""
 
 #. translators: %s: file name.
 #: includes/class-wpfactory-wc-sts-files.php:219
 #: includes/class-wpfactory-wc-sts-files.php:304
+#, php-format
 msgid "%s could not be uploaded."
 msgstr ""
 
@@ -1607,10 +1695,10 @@ msgstr ""
 
 #. translators: %s: request number.
 #: includes/class-wpfactory-wc-sts-guest.php:513
+#, php-format
 msgid "Thanks, we received your request #%s. We will reply by email. Keep the link we sent you to follow this request."
 msgstr ""
 
-#. translators: %s: request number.
 #: includes/class-wpfactory-wc-sts-guest.php:514
 #: includes/class-wpfactory-wc-sts-inc.php:1910
 msgid "Thanks, your message was sent. We will reply by email."
@@ -1636,41 +1724,49 @@ msgstr ""
 
 #. translators: 1: who, 2: old status, 3: new status.
 #: includes/class-wpfactory-wc-sts-history.php:111
+#, php-format
 msgid "%1$s changed the status from %2$s to %3$s"
 msgstr ""
 
 #. translators: 1: who, 2: new status.
 #: includes/class-wpfactory-wc-sts-history.php:111
+#, php-format
 msgid "%1$s set the status to %2$s"
 msgstr ""
 
 #. translators: 1: who, 2: priority.
 #: includes/class-wpfactory-wc-sts-history.php:114
+#, php-format
 msgid "%1$s set the priority to %2$s"
 msgstr ""
 
 #. translators: 1: who, 2: team member.
 #: includes/class-wpfactory-wc-sts-history.php:117
+#, php-format
 msgid "%1$s assigned the ticket to %2$s"
 msgstr ""
 
 #. translators: %s: who.
 #: includes/class-wpfactory-wc-sts-history.php:117
+#, php-format
 msgid "%s removed the assignee"
 msgstr ""
 
 #. translators: 1: who, 2: tag.
 #: includes/class-wpfactory-wc-sts-history.php:120
+#, php-format
 msgid "%1$s added the tag %2$s"
 msgstr ""
 
 #. translators: 1: who, 2: tag.
 #: includes/class-wpfactory-wc-sts-history.php:123
+#, php-format
 msgid "%1$s removed the tag %2$s"
 msgstr ""
 
 #. translators: %d: number of earlier versions.
 #: includes/class-wpfactory-wc-sts-history.php:321
+#, php-format
 msgid "Edited (%d earlier version)"
 msgid_plural "Edited (%d earlier versions)"
 msgstr[0] ""
@@ -1678,6 +1774,7 @@ msgstr[1] ""
 
 #. translators: 1: staff name, 2: date.
 #: includes/class-wpfactory-wc-sts-history.php:326
+#, php-format
 msgid "Changed by %1$s on %2$s. Text before:"
 msgstr ""
 
@@ -1696,11 +1793,13 @@ msgstr ""
 
 #. translators: 1: plugin name, 2: ticket number there, 3: status there.
 #: includes/class-wpfactory-wc-sts-import.php:677
+#, php-format
 msgid "Imported from %1$s (ticket %2$d, status \"%3$s\")."
 msgstr ""
 
 #. translators: %d: number of files.
 #: includes/class-wpfactory-wc-sts-import.php:684
+#, php-format
 msgid "%d attached file stays in the old plugin and was not copied."
 msgid_plural "%d attached files stay in the old plugin and were not copied."
 msgstr[0] ""
@@ -1718,7 +1817,6 @@ msgstr ""
 msgid "Bring tickets over from another helpdesk plugin, or download your tickets as a spreadsheet."
 msgstr ""
 
-#. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-import.php:770
 #: includes/class-wpfactory-wc-sts-inc.php:1569
 #: includes/class-wpfactory-wc-sts-init.php:539
@@ -1840,6 +1938,7 @@ msgstr ""
 #. translators: %d: number of tickets.
 #: includes/class-wpfactory-wc-sts-inbox.php:154
 #: includes/class-wpfactory-wc-sts-inbox.php:872
+#, php-format
 msgid "%d selected"
 msgstr ""
 
@@ -1852,10 +1951,12 @@ msgid "Not saved. Check your connection and try again."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:158
+#, php-format
 msgid "%s is also looking at this ticket."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:159
+#, php-format
 msgid "%s is writing a reply."
 msgstr ""
 
@@ -1898,11 +1999,13 @@ msgstr ""
 
 #. translators: %d: number of tickets.
 #: includes/class-wpfactory-wc-sts-inbox.php:171
+#, php-format
 msgid "Move %d selected tickets to the trash?"
 msgstr ""
 
 #. translators: 1: action, such as Close or Assign, 2: number of tickets.
 #: includes/class-wpfactory-wc-sts-inbox.php:173
+#, php-format
 msgid "%1$s: apply to %2$d selected tickets?"
 msgstr ""
 
@@ -1924,7 +2027,6 @@ msgstr ""
 msgid "Waiting on customer"
 msgstr ""
 
-#. translators: %s: number of articles.
 #: includes/class-wpfactory-wc-sts-inbox.php:267
 #: includes/class-wpfactory-wc-sts-inc.php:1486
 #: includes/class-wpfactory-wc-sts-kb.php:426
@@ -1954,6 +2056,7 @@ msgstr ""
 #. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-inbox.php:642
 #: includes/class-wpfactory-wc-sts-ui.php:742
+#, php-format
 msgid "%s ticket"
 msgid_plural "%s tickets"
 msgstr[0] ""
@@ -1963,16 +2066,19 @@ msgstr[1] ""
 #. translators: 1: view name, 2: number of tickets.
 #: includes/class-wpfactory-wc-sts-inbox.php:652
 #: includes/class-wpfactory-wc-sts-inbox.php:664
+#, php-format
 msgid "%1$s: %2$s"
 msgstr ""
 
 #. translators: 1: number of tickets, 2: search words.
 #: includes/class-wpfactory-wc-sts-inbox.php:655
+#, php-format
 msgid "%1$s for \"%2$s\""
 msgstr ""
 
 #. translators: 1: number of tickets, 2: order number.
 #: includes/class-wpfactory-wc-sts-inbox.php:658
+#, php-format
 msgid "%1$s of order #%2$s"
 msgstr ""
 
@@ -2026,6 +2132,7 @@ msgstr ""
 
 #. translators: %s: priority name.
 #: includes/class-wpfactory-wc-sts-inbox.php:733
+#, php-format
 msgid "%s priority"
 msgstr ""
 
@@ -2042,7 +2149,6 @@ msgstr ""
 msgid "This week"
 msgstr ""
 
-#. translators: 1: current page, 2: number of pages.
 #: includes/class-wpfactory-wc-sts-inbox.php:743
 #: includes/class-wpfactory-wc-sts-inbox.php:897
 msgid "Older"
@@ -2059,11 +2165,13 @@ msgstr ""
 #. translators: %s: search words.
 #: includes/class-wpfactory-wc-sts-inbox.php:787
 #: templates/help-center.php:43
+#, php-format
 msgid "Results for \"%s\""
 msgstr ""
 
 #. translators: %d: order ID.
 #: includes/class-wpfactory-wc-sts-inbox.php:790
+#, php-format
 msgid "Tickets of order %d"
 msgstr ""
 
@@ -2087,6 +2195,7 @@ msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-inbox.php:836
+#, php-format
 msgid "Select ticket #%s"
 msgstr ""
 
@@ -2112,11 +2221,13 @@ msgid "Assign to..."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:883
+#: includes/class-wpfactory-wc-sts-upgrade.php:222
 msgid "Assign"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:884
 #: includes/class-wpfactory-wc-sts-inbox.php:1443
+#: includes/class-wpfactory-wc-sts-upgrade.php:222
 msgid "Close"
 msgstr ""
 
@@ -2131,6 +2242,7 @@ msgstr ""
 #. translators: 1: current page, 2: number of pages.
 #: includes/class-wpfactory-wc-sts-inbox.php:896
 #: templates/ticket-list.php:83
+#, php-format
 msgid "Page %1$d of %2$d"
 msgstr ""
 
@@ -2141,16 +2253,19 @@ msgstr ""
 
 #. translators: %s: time, such as "3 hours".
 #: includes/class-wpfactory-wc-sts-inbox.php:1016
+#, php-format
 msgid "opened %s ago"
 msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-inbox.php:1043
+#, php-format
 msgid "Possible duplicate: this customer has another open ticket with the same subject (#%s)."
 msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-inbox.php:1044
+#, php-format
 msgid "Open #%s"
 msgstr ""
 
@@ -2246,6 +2361,7 @@ msgstr ""
 
 #. translators: %s: date.
 #: includes/class-wpfactory-wc-sts-inbox.php:1381
+#, php-format
 msgid "Customer since %s"
 msgstr ""
 
@@ -2264,6 +2380,7 @@ msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-inbox.php:1398
+#, php-format
 msgid "Open ticket #%s"
 msgstr ""
 
@@ -2280,6 +2397,7 @@ msgid "Previous ticket"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:1434
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
 msgid "Close the ticket"
 msgstr ""
 
@@ -2327,6 +2445,7 @@ msgstr ""
 
 #. translators: 1: steps done, 2: number of steps.
 #: includes/class-wpfactory-wc-sts-inbox.php:1502
+#, php-format
 msgid "%1$d of %2$d done"
 msgstr ""
 
@@ -2392,7 +2511,7 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-inc.php:449
 #: includes/class-wpfactory-wc-sts-inc.php:457
 #: includes/class-wpfactory-wc-sts-inc.php:1741
-#: includes/class-wpfactory-wc-sts-init.php:1211
+#: includes/class-wpfactory-wc-sts-init.php:1212
 msgid "Tickets"
 msgstr ""
 
@@ -2551,6 +2670,7 @@ msgstr ""
 
 #. translators: %s: name of the store staff member who replied.
 #: includes/class-wpfactory-wc-sts-inc.php:1335
+#, php-format
 msgid "Store: %s"
 msgstr ""
 
@@ -2560,11 +2680,13 @@ msgstr ""
 
 #. translators: %s: customer name.
 #: includes/class-wpfactory-wc-sts-inc.php:1340
+#, php-format
 msgid "Customer: %s"
 msgstr ""
 
 #. translators: %s: number of open tickets.
 #: includes/class-wpfactory-wc-sts-inc.php:1443
+#, php-format
 msgid "%s open ticket"
 msgid_plural "%s open tickets"
 msgstr[0] ""
@@ -2595,7 +2717,7 @@ msgid "Need help with this order?"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inc.php:1726
-#: includes/class-wpfactory-wc-sts-init.php:1216
+#: includes/class-wpfactory-wc-sts-init.php:1217
 #: includes/class-wpfactory-wc-sts-ui.php:1357
 #: includes/class-wpfactory-wc-sts-ui.php:1376
 msgid "Get help"
@@ -2629,6 +2751,7 @@ msgstr ""
 
 #. translators: 1: reason or message start, 2: order number.
 #: includes/class-wpfactory-wc-sts-inc.php:2007
+#, php-format
 msgid "%1$s (order #%2$s)"
 msgstr ""
 
@@ -2650,17 +2773,18 @@ msgstr ""
 
 #. translators: %d: number of articles.
 #: includes/class-wpfactory-wc-sts-init.php:180
+#, php-format
 msgid "%d help articles might answer your question. They are listed under the message."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:290
 #: includes/class-wpfactory-wc-sts-init.php:536
-#: includes/class-wpfactory-wc-sts-upgrade.php:105
+#: includes/class-wpfactory-wc-sts-upgrade.php:337
 msgid "Automation"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:344
-#: includes/class-wpfactory-wc-sts-init.php:1440
+#: includes/class-wpfactory-wc-sts-init.php:1441
 msgid "You are not allowed to change these settings."
 msgstr ""
 
@@ -2688,7 +2812,7 @@ msgid "Basics"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:465
-#: includes/class-wpfactory-wc-sts-upgrade.php:122
+#: includes/class-wpfactory-wc-sts-upgrade.php:354
 msgid "Team"
 msgstr ""
 
@@ -2737,7 +2861,7 @@ msgid "All changes saved"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:595
-#: includes/class-wpfactory-wc-sts-init.php:1156
+#: includes/class-wpfactory-wc-sts-init.php:1157
 msgid "More settings"
 msgstr ""
 
@@ -2771,6 +2895,7 @@ msgstr ""
 
 #. translators: %d: number of fields.
 #: includes/class-wpfactory-wc-sts-init.php:881
+#, php-format
 msgid "%d field, shown by product, category, topic or reason"
 msgid_plural "%d fields, shown by product, category, topic or reason"
 msgstr[0] ""
@@ -2781,7 +2906,6 @@ msgstr[1] ""
 msgid "Extra questions on the new ticket form. None yet."
 msgstr ""
 
-#. translators: %d: number of fields.
 #: includes/class-wpfactory-wc-sts-init.php:882
 msgid "Manage fields"
 msgstr ""
@@ -2800,6 +2924,7 @@ msgstr ""
 
 #. translators: %s: email name.
 #: includes/class-wpfactory-wc-sts-init.php:947
+#, php-format
 msgid "Edit the \"%s\" email"
 msgstr ""
 
@@ -2868,19 +2993,19 @@ msgid "More assignment settings"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:997
-#: includes/class-wpfactory-wc-sts-init.php:1169
+#: includes/class-wpfactory-wc-sts-init.php:1170
 #: includes/class-wpfactory-wc-sts-ui.php:654
 msgid "Statuses"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:998
-#: includes/class-wpfactory-wc-sts-init.php:1170
+#: includes/class-wpfactory-wc-sts-init.php:1171
 #: includes/class-wpfactory-wc-sts-ui.php:636
 msgid "Priorities"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:999
-#: includes/class-wpfactory-wc-sts-init.php:1171
+#: includes/class-wpfactory-wc-sts-init.php:1172
 #: includes/class-wpfactory-wc-sts-ui.php:645
 #: includes/class-wpfactory-wc-sts-ui.php:1411
 msgid "Subjects"
@@ -2888,6 +3013,7 @@ msgstr ""
 
 #. translators: %s: list name.
 #: includes/class-wpfactory-wc-sts-init.php:1003
+#, php-format
 msgid "Manage %s"
 msgstr ""
 
@@ -2924,6 +3050,7 @@ msgstr ""
 
 #. translators: %s: plugin names.
 #: includes/class-wpfactory-wc-sts-init.php:1090
+#, php-format
 msgid "From %s. A check shows the counts first."
 msgstr ""
 
@@ -2951,211 +3078,214 @@ msgstr ""
 msgid "Careful here"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1148
+#: includes/class-wpfactory-wc-sts-init.php:1149
+#: includes/class-wpfactory-wc-sts-upgrade.php:255
 msgid "Support period and auto-close"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1155
+#: includes/class-wpfactory-wc-sts-init.php:1156
+#: includes/class-wpfactory-wc-sts-upgrade.php:260
 msgid "Team targets"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1210
+#: includes/class-wpfactory-wc-sts-init.php:1211
 #: includes/class-wpfactory-wc-sts-ui.php:1352
 msgid "My Account menu label"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1215
+#: includes/class-wpfactory-wc-sts-init.php:1216
 msgid "Order button label"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1220
+#: includes/class-wpfactory-wc-sts-init.php:1221
 #: includes/class-wpfactory-wc-sts-ui.php:1383
 msgid "Hide closed tickets from customers"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1224
+#: includes/class-wpfactory-wc-sts-init.php:1225
 #: includes/class-wpfactory-wc-sts-ui.php:1435
 msgid "Message after a customer opens a ticket"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1228
+#: includes/class-wpfactory-wc-sts-init.php:1229
 msgid "Message after a customer replies"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1232
+#: includes/class-wpfactory-wc-sts-init.php:1233
 msgid "Remove data on delete"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1233
+#: includes/class-wpfactory-wc-sts-init.php:1234
 msgid "Delete all tickets, replies, saved replies and these settings when the plugin is deleted. Off by default. Data is kept while the free or Pro edition is still installed, because both use the same tickets."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1255
+#: includes/class-wpfactory-wc-sts-init.php:1256
 msgid "No topic"
 msgstr ""
 
 #. translators: %s: reason.
-#: includes/class-wpfactory-wc-sts-init.php:1264
+#: includes/class-wpfactory-wc-sts-init.php:1265
+#, php-format
 msgid "Topic for \"%s\""
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1274
+#: includes/class-wpfactory-wc-sts-init.php:1275
 msgid "Guest tickets"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1275
+#: includes/class-wpfactory-wc-sts-init.php:1276
 msgid "Customers without an account can ask for help with an order by entering the order number and billing email (on the My Account login screen and on pages with the shortcode). They follow their request through a private link sent by email."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1280
+#: includes/class-wpfactory-wc-sts-init.php:1281
 msgid "Guests can see all their tickets"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1281
+#: includes/class-wpfactory-wc-sts-init.php:1282
 msgid "With guest tickets on, a guest can ask for a one-time code by email and then see every ticket of that email address."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1285
+#: includes/class-wpfactory-wc-sts-init.php:1286
 msgid "Let customers choose a priority"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1289
+#: includes/class-wpfactory-wc-sts-init.php:1290
 msgid "Let customers attach files"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1293
+#: includes/class-wpfactory-wc-sts-init.php:1294
 msgid "Allowed file types"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1295
+#: includes/class-wpfactory-wc-sts-init.php:1296
 msgid "Comma separated, for example jpg,png,pdf. Empty: jpg, jpeg, png, gif and pdf."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1299
+#: includes/class-wpfactory-wc-sts-init.php:1300
 msgid "Maximum file size (MB)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1300
+#: includes/class-wpfactory-wc-sts-init.php:1301
 msgid "Never above the upload limit of your server."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1304
+#: includes/class-wpfactory-wc-sts-init.php:1305
 msgid "Files per message"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1320
+#: includes/class-wpfactory-wc-sts-init.php:1321
 msgid "Role that can be assigned tickets"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1321
+#: includes/class-wpfactory-wc-sts-init.php:1322
 msgid "Users with this role can see and answer tickets in wp-admin and, for tickets assigned to them, in My Account. Shop managers and administrators always can."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1325
+#: includes/class-wpfactory-wc-sts-init.php:1326
 msgid "Default assignee"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1326
+#: includes/class-wpfactory-wc-sts-init.php:1327
 msgid "Handles tickets that are not assigned to anyone. Subjects can assign their own person (Helpdesk > Subjects)."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1330
+#: includes/class-wpfactory-wc-sts-init.php:1331
 msgid "Email the assignee about new tickets and replies"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1334
+#: includes/class-wpfactory-wc-sts-init.php:1335
 msgid "Ask before sending a reply or note"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1335
+#: includes/class-wpfactory-wc-sts-init.php:1336
 msgid "The inbox asks for a confirmation that names who will see the message, so a private note is never sent to a customer by mistake."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1340
+#: includes/class-wpfactory-wc-sts-init.php:1341
 msgid "Show tickets waiting for a reply in the admin bar"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1341
+#: includes/class-wpfactory-wc-sts-init.php:1342
 msgid "A count in the top bar for team members, linked to the inbox."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1355
+#: includes/class-wpfactory-wc-sts-init.php:1356
 msgid "Email the store about new tickets and replies"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1359
+#: includes/class-wpfactory-wc-sts-init.php:1360
 msgid "Store email address"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1364
+#: includes/class-wpfactory-wc-sts-init.php:1365
 msgid "Email the customer (confirmations and store replies)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1368
+#: includes/class-wpfactory-wc-sts-init.php:1369
 msgid "Email customers \"We received your reply\" when they reply"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1369
+#: includes/class-wpfactory-wc-sts-init.php:1370
 msgid "Off: customer replies only notify your team."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1373
+#: includes/class-wpfactory-wc-sts-init.php:1374
 msgid "Customer email subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1377
+#: includes/class-wpfactory-wc-sts-init.php:1378
 msgid "Customer email text"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1381
+#: includes/class-wpfactory-wc-sts-init.php:1382
 msgid "Staff email subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1382
+#: includes/class-wpfactory-wc-sts-init.php:1383
 msgid "Used for the store and assignee emails. Empty: a subject with the ticket number and title."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1386
+#: includes/class-wpfactory-wc-sts-init.php:1387
 msgid "Staff email text"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1390
+#: includes/class-wpfactory-wc-sts-init.php:1391
 msgid "Email the customer when the team closes a ticket"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1391
+#: includes/class-wpfactory-wc-sts-init.php:1392
 msgid "Also when a ticket closes automatically. Not sent when customers close their own ticket."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1395
+#: includes/class-wpfactory-wc-sts-init.php:1396
 msgid "Closed email subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1396
+#: includes/class-wpfactory-wc-sts-init.php:1397
 msgid "Empty: a subject with the ticket number and title."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1400
+#: includes/class-wpfactory-wc-sts-init.php:1401
 msgid "Closed email text"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1404
+#: includes/class-wpfactory-wc-sts-init.php:1405
 msgid "Email the customer when the team changes the status"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1405
+#: includes/class-wpfactory-wc-sts-init.php:1406
 msgid "Not sent when the change comes with a reply: the reply email already tells them."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1409
+#: includes/class-wpfactory-wc-sts-init.php:1410
 msgid "Status email subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1413
+#: includes/class-wpfactory-wc-sts-init.php:1414
 msgid "Status email text"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-init.php:1504
+#: includes/class-wpfactory-wc-sts-init.php:1505
 msgid "Settings saved."
 msgstr ""
 
@@ -3238,6 +3368,7 @@ msgstr ""
 
 #. translators: %s: number of articles.
 #: includes/class-wpfactory-wc-sts-kb.php:424
+#, php-format
 msgid "%s help article"
 msgid_plural "%s help articles"
 msgstr[0] ""
@@ -3292,6 +3423,7 @@ msgstr ""
 
 #. translators: %s: time, e.g. "3 days".
 #: includes/class-wpfactory-wc-sts-kb.php:456
+#, php-format
 msgid "Updated %s ago"
 msgstr ""
 
@@ -3301,6 +3433,7 @@ msgid "Not published yet"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-kb.php:459
+#: includes/class-wpfactory-wc-sts-upgrade.php:222
 msgid "View"
 msgstr ""
 
@@ -3310,6 +3443,7 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-kb.php:463
 #: includes/class-wpfactory-wc-sts-ui.php:746
 #: includes/class-wpfactory-wc-sts-ui.php:1025
+#, php-format
 msgid "Edit %s"
 msgstr ""
 
@@ -3331,6 +3465,7 @@ msgstr ""
 
 #. translators: %s: number of articles.
 #: includes/class-wpfactory-wc-sts-kb.php:482
+#, php-format
 msgid "%s article"
 msgid_plural "%s articles"
 msgstr[0] ""
@@ -3387,10 +3522,10 @@ msgstr ""
 
 #. translators: %s: number of free credits.
 #: includes/class-wpfactory-wc-sts-kb.php:582
+#, php-format
 msgid "Free WPFactory AI account: %s credits every month."
 msgstr ""
 
-#. translators: %s: number of free credits.
 #: includes/class-wpfactory-wc-sts-kb.php:583
 #: includes/class-wpfactory-wc-sts-kb.php:704
 msgid "Turn on AI"
@@ -3418,6 +3553,7 @@ msgstr ""
 
 #. translators: %s: article title.
 #: includes/class-wpfactory-wc-sts-kb.php:747
+#, php-format
 msgid "Draft saved: %s. Check it, then publish."
 msgstr ""
 
@@ -3455,6 +3591,7 @@ msgstr ""
 
 #. translators: %d: number of files.
 #: includes/class-wpfactory-wc-sts-lifecycle.php:289
+#, php-format
 msgid "%d file of this ticket was deleted."
 msgid_plural "%d files of this ticket were deleted."
 msgstr[0] ""
@@ -3478,6 +3615,7 @@ msgstr ""
 
 #. translators: %s: ticket number.
 #: includes/class-wpfactory-wc-sts-lifecycle.php:441
+#, php-format
 msgid "Removed ticket %s"
 msgstr ""
 
@@ -3523,10 +3661,10 @@ msgstr ""
 
 #. translators: %s: store name.
 #: includes/class-wpfactory-wc-sts-otp.php:261
+#, php-format
 msgid "Your code for %s support"
 msgstr ""
 
-#. translators: %s: store name.
 #: includes/class-wpfactory-wc-sts-otp.php:262
 msgid "Use this code to see your support requests:"
 msgstr ""
@@ -3596,6 +3734,7 @@ msgstr ""
 
 #. translators: %d: number of tickets.
 #: includes/class-wpfactory-wc-sts-teamwork.php:105
+#, php-format
 msgid "%d ticket waiting for a reply"
 msgid_plural "%d tickets waiting for a reply"
 msgstr[0] ""
@@ -3619,6 +3758,7 @@ msgstr ""
 
 #. translators: %s: view name.
 #: includes/class-wpfactory-wc-sts-teamwork.php:282
+#, php-format
 msgid "Remove the saved view %s"
 msgstr ""
 
@@ -3702,6 +3842,7 @@ msgid "Continue"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:235
+#, php-format
 msgid "Moved to position %d"
 msgstr ""
 
@@ -3711,20 +3852,22 @@ msgstr ""
 
 #. translators: 1: tickets found, 2: new, 3: already imported, 4: replies, 5: private notes, 6: files.
 #: includes/class-wpfactory-wc-sts-ui.php:238
+#, php-format
 msgid "%1$d tickets found: %2$d to import, %3$d already imported. %4$d replies, %5$d private notes, %6$d attached files (files are not copied)."
 msgstr ""
 
 #. translators: 1: tickets imported so far, 2: tickets left.
 #: includes/class-wpfactory-wc-sts-ui.php:240
+#, php-format
 msgid "Imported %1$d so far, %2$d left..."
 msgstr ""
 
 #. translators: %d: tickets imported.
 #: includes/class-wpfactory-wc-sts-ui.php:242
+#, php-format
 msgid "Done: %d tickets imported. They are in the inbox."
 msgstr ""
 
-#. translators: %d: tickets imported.
 #: includes/class-wpfactory-wc-sts-ui.php:243
 msgid "The import stopped. Run it again to continue where it stopped."
 msgstr ""
@@ -3847,6 +3990,7 @@ msgstr ""
 
 #. translators: %s: name.
 #: includes/class-wpfactory-wc-sts-ui.php:726
+#, php-format
 msgid "Move %s. Use the arrow keys."
 msgstr ""
 
@@ -3854,11 +3998,12 @@ msgstr ""
 #. translators: %s: saved reply title.
 #: includes/class-wpfactory-wc-sts-ui.php:752
 #: includes/class-wpfactory-wc-sts-ui.php:1028
+#, php-format
 msgid "Delete %s"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:769
-#: includes/class-wpfactory-wc-sts-upgrade.php:193
+#: includes/class-wpfactory-wc-sts-upgrade.php:425
 msgid "Name"
 msgstr ""
 
@@ -3895,10 +4040,11 @@ msgid "Order status update"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:907
-msgid "Hi {customer_first_name},\n\"
-"\n\"
-"Thanks for your patience. Your order #{order_number} is on its way and you will get the tracking details by email.\n\"
-"\n\"
+msgid ""
+"Hi {customer_first_name},\n"
+"\n"
+"Thanks for your patience. Your order #{order_number} is on its way and you will get the tracking details by email.\n"
+"\n"
 "The {store_name} team"
 msgstr ""
 
@@ -3907,10 +4053,11 @@ msgid "Return instructions"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:908
-msgid "Hi {customer_first_name},\n\"
-"\n\"
-"We are sorry the item did not work out. Please send it back in its original packaging and reply here with the tracking number. We will take it from there.\n\"
-"\n\"
+msgid ""
+"Hi {customer_first_name},\n"
+"\n"
+"We are sorry the item did not work out. Please send it back in its original packaging and reply here with the tracking number. We will take it from there.\n"
+"\n"
 "The {store_name} team"
 msgstr ""
 
@@ -3919,10 +4066,11 @@ msgid "Thanks for your patience"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:909
-msgid "Hi {customer_first_name},\n\"
-"\n\"
-"Thank you for your patience while we look into ticket #{ticket_number}. We will update you here as soon as we know more.\n\"
-"\n\"
+msgid ""
+"Hi {customer_first_name},\n"
+"\n"
+"Thank you for your patience while we look into ticket #{ticket_number}. We will update you here as soon as we know more.\n"
+"\n"
 "The {store_name} team"
 msgstr ""
 
@@ -3957,6 +4105,7 @@ msgstr ""
 
 #. translators: %s: number of saved replies.
 #: includes/class-wpfactory-wc-sts-ui.php:954
+#, php-format
 msgid "%s saved reply"
 msgid_plural "%s saved replies"
 msgstr[0] ""
@@ -3968,7 +4117,6 @@ msgstr[1] ""
 msgid "No saved replies yet"
 msgstr ""
 
-#. translators: %s: number of saved replies.
 #: includes/class-wpfactory-wc-sts-ui.php:955
 msgid "Answers you send often. Insert them from any ticket with one click; placeholders fill in for each customer."
 msgstr ""
@@ -4089,6 +4237,7 @@ msgstr ""
 
 #. translators: 1: step, 2: steps.
 #: includes/class-wpfactory-wc-sts-ui.php:1308
+#, php-format
 msgid "Step %1$d of %2$d"
 msgstr ""
 
@@ -4230,9 +4379,10 @@ msgid "Send new ticket alerts to"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:1470
-#: includes/class-wpfactory-wc-sts-upgrade.php:169
-#: includes/class-wpfactory-wc-sts-upgrade.php:181
-#: includes/class-wpfactory-wc-sts-upgrade.php:199
+#: includes/class-wpfactory-wc-sts-upgrade.php:120
+#: includes/class-wpfactory-wc-sts-upgrade.php:401
+#: includes/class-wpfactory-wc-sts-upgrade.php:413
+#: includes/class-wpfactory-wc-sts-upgrade.php:431
 #: templates/order-tracking.php:32
 msgid "(opens in a new tab)"
 msgstr ""
@@ -4247,10 +4397,10 @@ msgstr ""
 
 #. translators: %s: menu label.
 #: includes/class-wpfactory-wc-sts-ui.php:1475
+#, php-format
 msgid "Customers can now open tickets from My Account under \"%s\"."
 msgstr ""
 
-#. translators: %s: menu label.
 #: includes/class-wpfactory-wc-sts-ui.php:1477
 msgid "Next steps"
 msgstr ""
@@ -4289,194 +4439,559 @@ msgstr ""
 
 #. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-ui.php:1484
+#, php-format
 msgid "Draft replies and summaries with AI. A free WPFactory AI account gets %d free credits a month."
 msgstr ""
 
-#. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-ui.php:1486
 msgid "Review all settings"
 msgstr ""
 
-#. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-ui.php:1486
 msgid "Assignment, notifications, ticket form and more."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:68
-#: includes/class-wpfactory-wc-sts-upgrade.php:198
-#: includes/class-wpfactory-wc-sts-upgrade.php:200
-msgid "Companies"
+#: includes/class-wpfactory-wc-sts-upgrade.php:88
+#: includes/class-wpfactory-wc-sts-upgrade.php:221
+msgid "Team permissions"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:82
-#: includes/class-wpfactory-wc-sts-upgrade.php:171
-msgid "Pro features"
+#: includes/class-wpfactory-wc-sts-upgrade.php:89
+#: includes/class-wpfactory-wc-sts-upgrade.php:226
+msgid "Ratings"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:90
+#: includes/class-wpfactory-wc-sts-upgrade.php:230
+msgid "Order actions"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:91
+#: includes/class-wpfactory-wc-sts-upgrade.php:235
+msgid "Email piping"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:92
+#: includes/class-wpfactory-wc-sts-upgrade.php:245
+msgid "Paid support"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:93
+#: includes/class-wpfactory-wc-sts-upgrade.php:250
+msgid "API and webhooks"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:94
+msgid "Targets and auto-close"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:95
+#: includes/class-wpfactory-wc-sts-upgrade.php:266
+msgid "Proactive tickets"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-upgrade.php:96
+msgid "Workflow rules"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:97
+#: includes/class-wpfactory-wc-sts-upgrade.php:280
+msgid "Working hours"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:120
+msgid "Helpdesk Pro"
+msgstr ""
+
+#. translators: %s: "Helpdesk Pro", linked to the Pro plugin page.
+#: includes/class-wpfactory-wc-sts-upgrade.php:122
+#, php-format
+msgid "You will need %s."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:167
+msgid "Opens at"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:167
+msgid "Closes at"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:221
+msgid "What each team role may do, and on which tickets. Administrators can always do everything."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:222
+msgid "Permissions by role"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:222
+msgid "Limit a role to some actions, on its own tickets or on all tickets."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:223
+msgid "Replies need approval"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:223
+msgid "Replies from these roles wait as drafts until a team member without this setting sends them. Private notes are not held."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:227
+msgid "Ask customers to rate closed tickets"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:227
+msgid "One email when a ticket closes, with three answers: Good, Okay, Bad. Results in Helpdesk > Reports."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:230
+msgid "Staff can act on the order from the ticket. Every action asks for confirmation and is recorded as a private note on the ticket."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:231
+msgid "Allow refunds from tickets"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:231
+msgid "Refunds use WooCommerce refunds; money goes back through the payment method when it supports refunds."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:232
+msgid "Roles that may refund"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:232
+msgid "Users also need permission to edit orders. Empty: administrators and shop managers."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:235
+msgid "Customers answer ticket emails from their inbox and the answer is added to the ticket. Use a mailbox only for support replies."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:236
+msgid "Read replies from a mailbox"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:237
+msgid "Mailbox address"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:237
+msgid "Customers reply to this address (it becomes the Reply-To of ticket emails)."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:238
+msgid "Protocol"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:238
+msgid "POP3"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:239
+msgid "Server"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:240
+msgid "Port"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:241
+msgid "Open a new ticket for emails that are not replies"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:241
+msgid "Off: such emails are left in the mailbox."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:242
+msgid "More mailboxes (brands)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:242
+msgid "Each mailbox has its own address, sender name and server."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:245
+msgid "Sell priority support or support tickets as products, with a support period per product."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:246
+msgid "A support ticket credit is needed to open a ticket"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:246
+msgid "Customers with priority support never need a credit. Chats, emails and tickets your team opens never use credits."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:247
+msgid "Product that sells more credits (ID)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:247
+msgid "Shown as a link when a customer has no credits left."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:250
+msgid "A REST API to create and answer tickets, signed webhooks when tickets change, and an MCP server for AI agents."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:251
+msgid "Webhook addresses"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:251
+msgid "One address per line."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:252
+msgid "Webhook secret"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:252
+msgid "Signs each webhook so the receiver can check it came from your store."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:256
+msgid "Support period (days after purchase)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:256
+msgid "Customers cannot open a request about an item after this period. Each product can set its own period."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:257
+msgid "Close tickets waiting on the customer after (days)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:257
+msgid "When the store replied last and the customer stays silent."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:258
+msgid "Warn the customer this many days before closing"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:261
+msgid "Team target: first reply within (hours)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:261
+msgid "Internal target shown in the inbox only, never to customers. Late tickets show in an Overdue view."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:262
+msgid "Team target: answer customer replies within (hours)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:262
+msgid "Internal target shown in the inbox only."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:266
+msgid "Open a ticket before the customer has to ask. One ticket per order and reason."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:267
+msgid "When a payment fails"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:268
+msgid "When an order stays in a status too long"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:269
+msgid "Status to watch"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:269
+msgid "Choose a status"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:270
+msgid "Days in that status"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:271
+msgid "When a refund is requested"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:271
+msgid "For returns plugins that add a \"refund requested\" or \"return requested\" order status."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:272
+msgid "Message the customer"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:272
+msgid "On: the customer gets an email with the ticket. Off: the ticket is for your team until someone replies."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:275
+msgid "Rules"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:275
+msgid "When something happens to a ticket and every condition matches, the actions run in order. Each run is logged as a private note."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:276
+msgid "When"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:276
+msgid "A ticket is created"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:276
+msgid "The customer replies"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:276
+msgid "The team replies"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:276
+msgid "The status changes"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:276
+msgid "The customer waits longer than (hours)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Then"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Assign, tag, set the status or priority, send a saved reply, add a private note or close the ticket."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Assign to (username or email)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Add tag"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Set status"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Set priority"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Send saved reply (title)"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:277
+msgid "Add private note"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:280
+msgid "When your team works. Reply targets and the Overdue view count only these hours. Times use the site time zone."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:281
+msgid "Count only working hours"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:282
+msgid "Opening hours"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:282
+msgid "Opening and closing time for each day of the week."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:283
+msgid "Holidays"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:283
+msgid "One date per line, as 2026-12-25. These days count as closed."
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:300
+#: includes/class-wpfactory-wc-sts-upgrade.php:430
+#: includes/class-wpfactory-wc-sts-upgrade.php:432
+msgid "Companies"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:314
+#: includes/class-wpfactory-wc-sts-upgrade.php:403
+msgid "Pro features"
+msgstr ""
+
+#: includes/class-wpfactory-wc-sts-upgrade.php:328
 msgid "Fix it from the ticket"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:98
+#: includes/class-wpfactory-wc-sts-upgrade.php:330
 msgid "Order panel next to the conversation: items, payment, shipping, tracking."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:99
+#: includes/class-wpfactory-wc-sts-upgrade.php:331
 msgid "Refunds, store credit, coupons and free replacement orders, each confirmed and logged."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:100
+#: includes/class-wpfactory-wc-sts-upgrade.php:332
 msgid "Returns and exchanges, payment links for pre-sales questions."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:107
+#: includes/class-wpfactory-wc-sts-upgrade.php:339
 msgid "Workflow rules: assign, tag, set priority, send a saved reply or close, on conditions you choose."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:108
+#: includes/class-wpfactory-wc-sts-upgrade.php:340
 msgid "Reply targets with an Overdue view, working hours and holidays, automatic closing."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:109
+#: includes/class-wpfactory-wc-sts-upgrade.php:341
 msgid "Tickets opened for you when a payment fails or an order is stuck."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:114
+#: includes/class-wpfactory-wc-sts-upgrade.php:346
 msgid "Tickets from email"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:116
+#: includes/class-wpfactory-wc-sts-upgrade.php:348
 msgid "Email piping (IMAP or POP3): emails become tickets and replies, with attachments."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:117
+#: includes/class-wpfactory-wc-sts-upgrade.php:349
 msgid "Several mailboxes, each with its own address and sender name."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:124
+#: includes/class-wpfactory-wc-sts-upgrade.php:356
 msgid "Support agent role with permissions per role: view, reply, assign, close."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:125
+#: includes/class-wpfactory-wc-sts-upgrade.php:357
 msgid "Draft then approve, watchers and CC, split and merge tickets."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:130
+#: includes/class-wpfactory-wc-sts-upgrade.php:362
 msgid "Customers and paid support"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:132
+#: includes/class-wpfactory-wc-sts-upgrade.php:364
 msgid "Companies: colleagues share their tickets."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:133
+#: includes/class-wpfactory-wc-sts-upgrade.php:365
 msgid "Sell priority support or ticket credits as WooCommerce products, support period per product."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:134
+#: includes/class-wpfactory-wc-sts-upgrade.php:366
 msgid "Satisfaction ratings after each ticket."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:139
+#: includes/class-wpfactory-wc-sts-upgrade.php:371
 msgid "Reports"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:141
+#: includes/class-wpfactory-wc-sts-upgrade.php:373
 msgid "Tickets per day, median first reply and time to close, replies by team member, satisfaction results."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:146
+#: includes/class-wpfactory-wc-sts-upgrade.php:378
 msgid "More AI"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:148
+#: includes/class-wpfactory-wc-sts-upgrade.php:380
 msgid "Use your own key (Anthropic, OpenAI, Google Gemini) or an AI plugin you already have, with a monthly spending limit."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:149
+#: includes/class-wpfactory-wc-sts-upgrade.php:381
 msgid "A suggested resolution for tickets with an order: refund, replacement or store credit, checked against the order."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:154
+#: includes/class-wpfactory-wc-sts-upgrade.php:386
 msgid "For developers"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:156
+#: includes/class-wpfactory-wc-sts-upgrade.php:388
 msgid "REST API to create and answer tickets, signed webhooks, and an MCP server for AI agents."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:169
-#: includes/class-wpfactory-wc-sts-upgrade.php:181
-#: includes/class-wpfactory-wc-sts-upgrade.php:199
+#: includes/class-wpfactory-wc-sts-upgrade.php:401
+#: includes/class-wpfactory-wc-sts-upgrade.php:413
+#: includes/class-wpfactory-wc-sts-upgrade.php:431
 msgid "See Helpdesk Pro"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:171
+#: includes/class-wpfactory-wc-sts-upgrade.php:403
 msgid "What Helpdesk Pro adds"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:171
+#: includes/class-wpfactory-wc-sts-upgrade.php:403
 msgid "Everything you use now keeps working, and AI replies are included in this plugin. Helpdesk Pro is a separate plugin that adds the following."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:181
+#: includes/class-wpfactory-wc-sts-upgrade.php:413
 msgid "Your tickets, replies and settings carry over when you install Pro."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:194
+#: includes/class-wpfactory-wc-sts-upgrade.php:426
 msgid "Email domains"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:194
+#: includes/class-wpfactory-wc-sts-upgrade.php:426
 msgid "Customers with these domains join automatically. Comma separated."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:195
+#: includes/class-wpfactory-wc-sts-upgrade.php:427
 msgid "Members (account emails)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:195
+#: includes/class-wpfactory-wc-sts-upgrade.php:427
 msgid "Comma separated. Emails without an account are skipped."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:198
-#: includes/class-wpfactory-wc-sts-upgrade.php:200
+#: includes/class-wpfactory-wc-sts-upgrade.php:430
+#: includes/class-wpfactory-wc-sts-upgrade.php:432
 msgid "No companies yet"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:198
+#: includes/class-wpfactory-wc-sts-upgrade.php:430
 msgid "Group customers of the same business. Their tickets show the company, and colleagues can see each other's tickets when sharing is on."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:199
+#: includes/class-wpfactory-wc-sts-upgrade.php:431
 msgid "Companies are part of Helpdesk Pro."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:200
+#: includes/class-wpfactory-wc-sts-upgrade.php:432
 msgid "Companies you add show here, with their domains, members and tickets."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:201
+#: includes/class-wpfactory-wc-sts-upgrade.php:433
 msgid "Customers who joined before a company was added are not grouped automatically."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:201
+#: includes/class-wpfactory-wc-sts-upgrade.php:433
 msgid "Match existing customers"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:202
+#: includes/class-wpfactory-wc-sts-upgrade.php:434
 msgid "Add company"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:202
+#: includes/class-wpfactory-wc-sts-upgrade.php:434
 msgid "Add company (Helpdesk Pro)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:209
+#: includes/class-wpfactory-wc-sts-upgrade.php:441
 msgid "Members see each other's tickets"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-upgrade.php:220
+#: includes/class-wpfactory-wc-sts-upgrade.php:452
 msgid "Save company"
 msgstr ""
 
@@ -4575,6 +5090,7 @@ msgstr ""
 
 #. translators: %s: email address.
 #: templates/guest-tickets.php:22
+#, php-format
 msgid "Requests sent from %s."
 msgstr ""
 
@@ -4615,6 +5131,7 @@ msgstr ""
 
 #. translators: %s: date.
 #: templates/order-tracking.php:40
+#, php-format
 msgid "shipped %s"
 msgstr ""
 
@@ -4640,6 +5157,7 @@ msgstr ""
 
 #. translators: %s: time since the last message, e.g. "2 hours ago".
 #: templates/ticket-list.php:58
+#, php-format
 msgid "updated %s"
 msgstr ""
 
@@ -4649,6 +5167,7 @@ msgstr ""
 
 #. translators: %s: name.
 #: templates/ticket-list.php:67
+#, php-format
 msgid "Opened by %s"
 msgstr ""
 
@@ -4675,6 +5194,7 @@ msgstr ""
 
 #. translators: 1: step number, 2: number of steps.
 #: templates/ticket-new.php:38
+#, php-format
 msgid "Step %1$d of %2$d: which order is it about?"
 msgstr ""
 
@@ -4684,6 +5204,7 @@ msgstr ""
 
 #. translators: 1: step number, 2: number of steps.
 #: templates/ticket-new.php:62
+#, php-format
 msgid "Step %1$d of %2$d: what is it about?"
 msgstr ""
 
@@ -4705,6 +5226,7 @@ msgstr ""
 
 #. translators: 1: step number, 2: number of steps.
 #: templates/ticket-new.php:102
+#, php-format
 msgid "Step %1$d of %2$d: tell us more"
 msgstr ""
 
@@ -4722,6 +5244,7 @@ msgstr ""
 
 #. translators: %s: ticket number.
 #: templates/ticket-sent.php:27
+#, php-format
 msgid "Your ticket number is #%s."
 msgstr ""
 
@@ -4731,6 +5254,7 @@ msgstr ""
 
 #. translators: %s: order number.
 #: templates/ticket-view.php:35
+#, php-format
 msgid "About order #%s"
 msgstr ""
 
@@ -4745,19 +5269,3 @@ msgstr ""
 #: templates/ticket-view.php:68
 msgid "Your reply"
 msgstr ""
-
-#. Plugin Name of the plugin
-#: support-ticket-system-for-woocommerce.php
-msgid "AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center"
-msgstr ""
-
-#. Description of the plugin
-#: support-ticket-system-for-woocommerce.php
-msgid "Customer support for WooCommerce: tickets from My Account and orders, a team inbox with order details, help center and self-hosted live chat."
-msgstr ""
-
-#. Author of the plugin
-#: support-ticket-system-for-woocommerce.php
-msgid "WPFactory"
-msgstr ""
-

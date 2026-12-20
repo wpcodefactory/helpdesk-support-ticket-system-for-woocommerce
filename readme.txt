@@ -3,8 +3,8 @@ Contributors: wpcodefactory
 Tags: helpdesk, support ticket, customer support, live chat, knowledge base
 Requires at least: 6.2
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 3.1.0
+Tested up to: 7.2
+Stable tag: 3.1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -113,6 +113,10 @@ Please report security bugs found in the source code of the plugin through the [
 5. The setup wizard.
 
 == Changelog ==
+
+= 3.1.1 - 20/12/2026 =
+* Tweak - Admin - Free: Pro settings (team permissions, ratings, order actions, email piping, paid support, webhooks) and the Automation tab show as disabled fields with a "You will need Pro" note.
+* Tested up to: 7.2.
 
 = 3.1.0 - 23/11/2026 =
 * New - Display name: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center. The plugin folder and slug stay the same, so updates and links keep working.
