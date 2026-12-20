@@ -1140,9 +1140,10 @@ if ( ! class_exists( 'WPFactory_WC_STS_Init' ) ) :
 		 * @param array $ids Section IDs of the tab (the first is the section).
 		 */
 		public function pane_automation( $ids ) {
-			$id = (string) reset( $ids );
-			if ( 'pro_automation' === $id ) {
-				$sections = $this->sections();
+			$id       = (string) reset( $ids );
+			$sections = $this->sections();
+			// A section that draws its own cards (the locked preview in the free edition) is drawn as is.
+			if ( 'pro_automation' === $id && empty( $sections[ $id ]['render'] ) ) {
 				$this->card(
 					$id,
 					__( 'Support period and auto-close', 'support-ticket-system-for-woocommerce' ),

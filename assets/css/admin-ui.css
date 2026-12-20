@@ -2659,6 +2659,24 @@ dialog.hd-app::backdrop {
 	background: var(--surface-2);
 }
 
+/* Pro settings shown locked in the free edition, each with a "You will need Helpdesk Pro." note. */
+.hd-app .setting.is-pro .ctl {
+	opacity: 0.55;
+}
+
+.hd-app .setting.is-pro .ctl :disabled,
+.hd-app .setting.is-pro .ctl .toggle {
+	cursor: not-allowed;
+}
+
+.hd-app .setting.is-pro .pro-note {
+	margin-top: 2px;
+}
+
+.hd-app .setting.is-pro .pro-note a {
+	font-weight: 700;
+}
+
 .hd-app .choice-detail {
 	border-top: 1px solid var(--line);
 	padding-top: var(--s4);

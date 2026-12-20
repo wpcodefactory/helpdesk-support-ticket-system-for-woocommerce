@@ -54,6 +54,238 @@ if ( ! class_exists( 'WPFactory_WC_STS_Upgrade' ) ) :
 			add_action( 'wpfactory_wc_sts_render_tab_pro', array( $this, 'render' ) );
 			add_filter( 'wpfactory_wc_sts_header_tabs', array( $this, 'companies_tab' ), 15 );
 			add_action( 'wpfactory_wc_sts_render_tab_companies', array( $this, 'render_companies' ) );
+			add_filter( 'wpfactory_wc_sts_settings_sections', array( $this, 'preview_sections' ), 99 );
+		}
+
+		/**
+		 * Whether Helpdesk Pro is active (the free plugin stands down then, so this is a second guard).
+		 *
+		 * @version 3.1.1
+		 * @since   3.1.1
+		 *
+		 * @return bool
+		 */
+		public static function is_pro() {
+			return function_exists( 'wpfactory_wc_sts_is_pro_active' ) && wpfactory_wc_sts_is_pro_active();
+		}
+
+		/**
+		 * Pro settings shown locked in Settings and Automation: each section draws its own cards and has no fields, so
+		 * nothing is posted or saved. A section that already exists (Pro or an add-on) is never replaced.
+		 *
+		 * @version 3.1.1
+		 * @since   3.1.1
+		 *
+		 * @param array $sections Settings sections: id => section.
+		 *
+		 * @return array
+		 */
+		public function preview_sections( $sections ) {
+			if ( self::is_pro() ) {
+				return $sections;
+			}
+			$previews = array(
+				'pro_team'       => __( 'Team permissions', 'support-ticket-system-for-woocommerce' ),
+				'pro_ratings'    => __( 'Ratings', 'support-ticket-system-for-woocommerce' ),
+				'pro_orders'     => __( 'Order actions', 'support-ticket-system-for-woocommerce' ),
+				'pro_piping'     => __( 'Email piping', 'support-ticket-system-for-woocommerce' ),
+				'pro_plans'      => __( 'Paid support', 'support-ticket-system-for-woocommerce' ),
+				'pro_api'        => __( 'API and webhooks', 'support-ticket-system-for-woocommerce' ),
+				'pro_automation' => __( 'Targets and auto-close', 'support-ticket-system-for-woocommerce' ),
+				'pro_proactive'  => __( 'Proactive tickets', 'support-ticket-system-for-woocommerce' ),
+				'pro_workflows'  => __( 'Workflow rules', 'support-ticket-system-for-woocommerce' ),
+				'pro_hours'      => __( 'Working hours', 'support-ticket-system-for-woocommerce' ),
+			);
+			foreach ( $previews as $id => $label ) {
+				if ( ! isset( $sections[ $id ] ) ) {
+					$sections[ $id ] = array(
+						'label'  => $label,
+						'fields' => array(),
+						'render' => array( $this, 'render_preview' ),
+					);
+				}
+			}
+			return $sections;
+		}
+
+		/**
+		 * "You will need Helpdesk Pro." with a link to the Pro plugin page.
+		 *
+		 * @version 3.1.1
+		 * @since   3.1.1
+		 *
+		 * @return string HTML.
+		 */
+		public static function pro_note() {
+			$link = '<a href="' . esc_url( self::URL ) . '" target="_blank" rel="noopener noreferrer" data-stsw-pro-cta>' . esc_html__( 'Helpdesk Pro', 'support-ticket-system-for-woocommerce' ) . '<span class="screen-reader-text"> ' . esc_html__( '(opens in a new tab)', 'support-ticket-system-for-woocommerce' ) . '</span></a>';
+			/* translators: %s: "Helpdesk Pro", linked to the Pro plugin page. */
+			return sprintf( esc_html__( 'You will need %s.', 'support-ticket-system-for-woocommerce' ), $link );
+		}
+
+		/**
+		 * One locked setting row: a disabled control with no name (never posted or saved) and the Pro note.
+		 *
+		 * @version 3.1.1
+		 * @since   3.1.1
+		 *
+		 * @param string $label   Setting name.
+		 * @param string $hint    What it does ('' : none).
+		 * @param string $control `switch`, `select`, `checks`, `text`, `email`, `number`, `password`, `textarea`, `time`.
+		 * @param array  $choices Options of `select` and `checks`; for the inputs: `placeholder`, or two values for `time`.
+		 */
+		public static function pro_field( $label, $hint = '', $control = 'switch', $choices = array() ) {
+			if ( self::is_pro() ) {
+				return;
+			}
+			static $n = 0;
+			$id   = 'hd-pro-preview-' . ( ++$n );
+			$aria = ' aria-labelledby="' . esc_attr( $id ) . '-t"';
+			$wide = false;
+			switch ( $control ) {
+				case 'select':
+					$html = '<select class="select" id="' . esc_attr( $id ) . '" disabled' . $aria . '>';
+					foreach ( $choices as $choice ) {
+						$html .= '<option>' . esc_html( $choice ) . '</option>';
+					}
+					$html .= '</select>';
+					break;
+				case 'checks':
+					$html = '<fieldset class="checks" id="' . esc_attr( $id ) . '" disabled' . $aria . '>';
+					foreach ( $choices as $choice ) {
+						$html .= '<label><input type="checkbox" disabled /> ' . esc_html( $choice ) . '</label>';
+					}
+					$html .= '</fieldset>';
+					$wide  = true;
+					break;
+				case 'textarea':
+					$html = '<textarea class="input" rows="3" id="' . esc_attr( $id ) . '" disabled' . $aria . '></textarea>';
+					$wide = true;
+					break;
+				case 'time':
+					$html = '';
+					foreach ( $choices as $i => $time ) {
+						$html .= '<input type="time" class="input" value="' . esc_attr( $time ) . '" disabled aria-label="' . esc_attr( 0 === $i ? __( 'Opens at', 'support-ticket-system-for-woocommerce' ) : __( 'Closes at', 'support-ticket-system-for-woocommerce' ) ) . '" />';
+					}
+					break;
+				case 'text':
+				case 'email':
+				case 'number':
+				case 'password':
+					$html = '<input type="' . esc_attr( $control ) . '" class="' . ( 'number' === $control ? 'input input-num' : 'input' ) . '" id="' . esc_attr( $id ) . '" disabled' . $aria . ( isset( $choices['placeholder'] ) ? ' placeholder="' . esc_attr( $choices['placeholder'] ) . '"' : '' ) . ' />';
+					break;
+				default:
+					$html = wp_kses(
+						WPFactory_WC_STS_UI::toggle(
+							'',
+							false,
+							array(
+								'id'              => $id,
+								'disabled'        => true,
+								'aria-labelledby' => $id . '-t',
+							)
+						),
+						WPFactory_WC_STS_UI::toggle_kses()
+					);
+			}
+			echo '<div class="setting is-pro' . ( $wide ? ' full' : '' ) . '"><div><p class="row-title" id="' . esc_attr( $id ) . '-t">' . esc_html( $label ) . '</p>';
+			if ( '' !== $hint ) {
+				echo '<div class="row-meta">' . esc_html( $hint ) . '</div>';
+			}
+			echo '<div class="row-meta pro-note">' . self::pro_note() . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in pro_note().
+			echo '</div><div class="ctl">' . $html . '</div></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts.
+		}
+
+		/**
+		 * Draws a locked Pro section in Settings or Automation, with the same names Pro uses.
+		 *
+		 * @version 3.1.1
+		 * @since   3.1.1
+		 *
+		 * @param WPFactory_WC_STS_Init $init Settings page.
+		 * @param string                $id   Section ID.
+		 */
+		public function render_preview( $init, $id ) {
+			if ( self::is_pro() ) {
+				return;
+			}
+			$roles = array();
+			foreach ( wp_roles()->get_names() as $role_name ) {
+				$roles[] = translate_user_role( $role_name );
+			}
+			$card = array(
+				'id'    => $id,
+				'class' => 'is-pro-card',
+			);
+			switch ( $id ) {
+				case 'pro_team':
+					$init->card_start( __( 'Team permissions', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'What each team role may do, and on which tickets. Administrators can always do everything.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Permissions by role', 'support-ticket-system-for-woocommerce' ), __( 'Limit a role to some actions, on its own tickets or on all tickets.', 'support-ticket-system-for-woocommerce' ), 'checks', array( __( 'View', 'support-ticket-system-for-woocommerce' ), __( 'Reply', 'support-ticket-system-for-woocommerce' ), __( 'Assign', 'support-ticket-system-for-woocommerce' ), __( 'Close', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Replies need approval', 'support-ticket-system-for-woocommerce' ), __( 'Replies from these roles wait as drafts until a team member without this setting sends them. Private notes are not held.', 'support-ticket-system-for-woocommerce' ), 'checks', $roles );
+					break;
+				case 'pro_ratings':
+					$init->card_start( __( 'Ratings', 'support-ticket-system-for-woocommerce' ), $card );
+					self::pro_field( __( 'Ask customers to rate closed tickets', 'support-ticket-system-for-woocommerce' ), __( 'One email when a ticket closes, with three answers: Good, Okay, Bad. Results in Helpdesk > Reports.', 'support-ticket-system-for-woocommerce' ) );
+					break;
+				case 'pro_orders':
+					$init->card_start( __( 'Order actions', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'Staff can act on the order from the ticket. Every action asks for confirmation and is recorded as a private note on the ticket.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Allow refunds from tickets', 'support-ticket-system-for-woocommerce' ), __( 'Refunds use WooCommerce refunds; money goes back through the payment method when it supports refunds.', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'Roles that may refund', 'support-ticket-system-for-woocommerce' ), __( 'Users also need permission to edit orders. Empty: administrators and shop managers.', 'support-ticket-system-for-woocommerce' ), 'checks', $roles );
+					break;
+				case 'pro_piping':
+					$init->card_start( __( 'Email piping', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'Customers answer ticket emails from their inbox and the answer is added to the ticket. Use a mailbox only for support replies.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Read replies from a mailbox', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'Mailbox address', 'support-ticket-system-for-woocommerce' ), __( 'Customers reply to this address (it becomes the Reply-To of ticket emails).', 'support-ticket-system-for-woocommerce' ), 'email', array( 'placeholder' => 'support@example.test' ) );
+					self::pro_field( __( 'Protocol', 'support-ticket-system-for-woocommerce' ), '', 'select', array( 'IMAP', __( 'POP3', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Server', 'support-ticket-system-for-woocommerce' ), '', 'text', array( 'placeholder' => 'imap.example.test' ) );
+					self::pro_field( __( 'Port', 'support-ticket-system-for-woocommerce' ), '', 'number', array( 'placeholder' => '993' ) );
+					self::pro_field( __( 'Open a new ticket for emails that are not replies', 'support-ticket-system-for-woocommerce' ), __( 'Off: such emails are left in the mailbox.', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'More mailboxes (brands)', 'support-ticket-system-for-woocommerce' ), __( 'Each mailbox has its own address, sender name and server.', 'support-ticket-system-for-woocommerce' ), 'text', array( 'placeholder' => 'help@example.test' ) );
+					break;
+				case 'pro_plans':
+					$init->card_start( __( 'Paid support', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'Sell priority support or support tickets as products, with a support period per product.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'A support ticket credit is needed to open a ticket', 'support-ticket-system-for-woocommerce' ), __( 'Customers with priority support never need a credit. Chats, emails and tickets your team opens never use credits.', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'Product that sells more credits (ID)', 'support-ticket-system-for-woocommerce' ), __( 'Shown as a link when a customer has no credits left.', 'support-ticket-system-for-woocommerce' ), 'number' );
+					break;
+				case 'pro_api':
+					$init->card_start( __( 'API and webhooks', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'A REST API to create and answer tickets, signed webhooks when tickets change, and an MCP server for AI agents.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Webhook addresses', 'support-ticket-system-for-woocommerce' ), __( 'One address per line.', 'support-ticket-system-for-woocommerce' ), 'textarea' );
+					self::pro_field( __( 'Webhook secret', 'support-ticket-system-for-woocommerce' ), __( 'Signs each webhook so the receiver can check it came from your store.', 'support-ticket-system-for-woocommerce' ), 'password' );
+					break;
+				case 'pro_automation':
+					$init->card_start( __( 'Support period and auto-close', 'support-ticket-system-for-woocommerce' ), $card );
+					self::pro_field( __( 'Support period (days after purchase)', 'support-ticket-system-for-woocommerce' ), __( 'Customers cannot open a request about an item after this period. Each product can set its own period.', 'support-ticket-system-for-woocommerce' ), 'number' );
+					self::pro_field( __( 'Close tickets waiting on the customer after (days)', 'support-ticket-system-for-woocommerce' ), __( 'When the store replied last and the customer stays silent.', 'support-ticket-system-for-woocommerce' ), 'number' );
+					self::pro_field( __( 'Warn the customer this many days before closing', 'support-ticket-system-for-woocommerce' ), '', 'number', array( 'placeholder' => '2' ) );
+					$init->card_end();
+					$init->card_start( __( 'Team targets', 'support-ticket-system-for-woocommerce' ), array( 'class' => 'is-pro-card' ) );
+					self::pro_field( __( 'Team target: first reply within (hours)', 'support-ticket-system-for-woocommerce' ), __( 'Internal target shown in the inbox only, never to customers. Late tickets show in an Overdue view.', 'support-ticket-system-for-woocommerce' ), 'number' );
+					self::pro_field( __( 'Team target: answer customer replies within (hours)', 'support-ticket-system-for-woocommerce' ), __( 'Internal target shown in the inbox only.', 'support-ticket-system-for-woocommerce' ), 'number' );
+					break;
+				case 'pro_proactive':
+					$statuses = function_exists( 'wc_get_order_statuses' ) ? array_values( wc_get_order_statuses() ) : array();
+					$init->card_start( __( 'Proactive tickets', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'Open a ticket before the customer has to ask. One ticket per order and reason.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'When a payment fails', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'When an order stays in a status too long', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'Status to watch', 'support-ticket-system-for-woocommerce' ), '', 'select', array_merge( array( __( 'Choose a status', 'support-ticket-system-for-woocommerce' ) ), $statuses ) );
+					self::pro_field( __( 'Days in that status', 'support-ticket-system-for-woocommerce' ), '', 'number', array( 'placeholder' => '3' ) );
+					self::pro_field( __( 'When a refund is requested', 'support-ticket-system-for-woocommerce' ), __( 'For returns plugins that add a "refund requested" or "return requested" order status.', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'Message the customer', 'support-ticket-system-for-woocommerce' ), __( 'On: the customer gets an email with the ticket. Off: the ticket is for your team until someone replies.', 'support-ticket-system-for-woocommerce' ) );
+					break;
+				case 'pro_workflows':
+					$init->card_start( __( 'Rules', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'When something happens to a ticket and every condition matches, the actions run in order. Each run is logged as a private note.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'When', 'support-ticket-system-for-woocommerce' ), '', 'select', array( __( 'A ticket is created', 'support-ticket-system-for-woocommerce' ), __( 'The customer replies', 'support-ticket-system-for-woocommerce' ), __( 'The team replies', 'support-ticket-system-for-woocommerce' ), __( 'The status changes', 'support-ticket-system-for-woocommerce' ), __( 'The customer waits longer than (hours)', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Then', 'support-ticket-system-for-woocommerce' ), __( 'Assign, tag, set the status or priority, send a saved reply, add a private note or close the ticket.', 'support-ticket-system-for-woocommerce' ), 'select', array( __( 'Assign to (username or email)', 'support-ticket-system-for-woocommerce' ), __( 'Add tag', 'support-ticket-system-for-woocommerce' ), __( 'Set status', 'support-ticket-system-for-woocommerce' ), __( 'Set priority', 'support-ticket-system-for-woocommerce' ), __( 'Send saved reply (title)', 'support-ticket-system-for-woocommerce' ), __( 'Add private note', 'support-ticket-system-for-woocommerce' ), __( 'Close the ticket', 'support-ticket-system-for-woocommerce' ) ) );
+					break;
+				case 'pro_hours':
+					$init->card_start( __( 'Working hours', 'support-ticket-system-for-woocommerce' ), $card + array( 'intro' => __( 'When your team works. Reply targets and the Overdue view count only these hours. Times use the site time zone.', 'support-ticket-system-for-woocommerce' ) ) );
+					self::pro_field( __( 'Count only working hours', 'support-ticket-system-for-woocommerce' ) );
+					self::pro_field( __( 'Opening hours', 'support-ticket-system-for-woocommerce' ), __( 'Opening and closing time for each day of the week.', 'support-ticket-system-for-woocommerce' ), 'time', array( '09:00', '17:00' ) );
+					self::pro_field( __( 'Holidays', 'support-ticket-system-for-woocommerce' ), __( 'One date per line, as 2026-12-25. These days count as closed.', 'support-ticket-system-for-woocommerce' ), 'textarea' );
+					break;
+				default:
+					return;
+			}
+			$init->card_end();
 		}
 
 		/**
