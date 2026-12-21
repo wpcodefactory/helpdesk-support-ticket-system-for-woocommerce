@@ -172,7 +172,22 @@ if ( ! class_exists( 'WPFactory_WC_STS_Customer' ) ) :
 			}
 			ob_start();
 			$this->render_page( 'all' === $view ? '' : $view );
-			return '<div class="wp-block-wpfactory-wc-sts">' . ob_get_clean() . '</div>';
+			return '<div class="wp-block-wpfactory-wc-sts">' . self::no_shortcodes( ob_get_clean() ) . '</div>';
+		}
+
+		/**
+		 * Stops screen output from being run as shortcodes again.
+		 *
+		 * Blocks render before the_content's do_shortcode pass, and the screens hold text people typed (a failed login
+		 * username, ticket subjects and messages). Square brackets become entities, which browsers show unchanged.
+		 * The screens print no inline script or style, where entities would not be decoded.
+		 *
+		 * @param string $html Screen output.
+		 *
+		 * @return string
+		 */
+		public static function no_shortcodes( $html ) {
+			return str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), (string) $html );
 		}
 
 		/*

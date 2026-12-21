@@ -1842,7 +1842,7 @@ if ( ! class_exists( 'WPFactory_WC_STS_Inc' ) ) :
 			}
 			ob_start();
 			WPFactory_WC_STS_Customer::get_instance()->render_page();
-			return ob_get_clean();
+			return WPFactory_WC_STS_Customer::no_shortcodes( ob_get_clean() ); // Page builders may run shortcodes twice.
 		}
 
 		/*
