@@ -62,7 +62,10 @@ if ( ! class_exists( 'WPFactory_WC_STS_Files' ) ) :
 		 */
 		public function __construct() {
 			self::$instance = $this;
+			add_action( 'init', array( $this, 'maybe_secure_stored_files' ), 30 );
+			add_action( 'template_redirect', array( $this, 'block_attachment_views' ), 0 );
 			add_action( 'template_redirect', array( $this, 'maybe_serve_protected_file' ), 1 );
+			add_filter( 'get_the_guid', array( $this, 'protected_guid' ), 10, 2 );
 			add_filter( 'wp_get_attachment_url', array( $this, 'protected_attachment_url' ), 10, 2 );
 			add_filter( 'ajax_query_attachments_args', array( $this, 'hide_protected_from_media_modal' ) );
 			add_action( 'pre_get_posts', array( $this, 'hide_protected_from_media_list' ) );
@@ -223,7 +226,8 @@ if ( ! class_exists( 'WPFactory_WC_STS_Files' ) ) :
 				$id = wp_insert_attachment(
 					array(
 						'post_mime_type' => $moved['type'],
-						'guid'           => $moved['url'],
+						'guid'           => $this->get_neutral_guid(), // Never the file URL: feeds print it.
+						'post_status'    => 'private', // `inherit` would take the ticket's `publish`: feeds, REST and attachment pages.
 						'post_parent'    => (int) $ticket_id,
 						'post_title'     => preg_replace( '/\.[^.]+$/', '', $name ),
 						'post_content'   => '',
@@ -307,7 +311,8 @@ if ( ! class_exists( 'WPFactory_WC_STS_Files' ) ) :
 				$id = wp_insert_attachment(
 					array(
 						'post_mime_type' => $moved['type'],
-						'guid'           => $moved['url'],
+						'guid'           => $this->get_neutral_guid(), // Never the file URL: feeds print it.
+						'post_status'    => 'private', // `inherit` would take the ticket's `publish`: feeds, REST and attachment pages.
 						'post_parent'    => (int) $ticket_id,
 						'post_title'     => preg_replace( '/\.[^.]+$/', '', $name ),
 						'post_content'   => '',
@@ -339,7 +344,8 @@ if ( ! class_exists( 'WPFactory_WC_STS_Files' ) ) :
 				wp_mkdir_p( $base );
 			}
 			if ( ! file_exists( $base . '/.htaccess' ) ) {
-				// Apache and LiteSpeed. Nginx ignores this file: there the random folder and file names protect the files.
+				// Apache and LiteSpeed. Nginx ignores this file: there the random folder and file names protect the files, so
+				// the direct URL must never be printed or stored where visitors can read it (see get_neutral_guid()).
 				@file_put_contents( $base . '/.htaccess', "# Ticket files are served by the plugin after an access check.\n<IfModule mod_authz_core.c>\n\tRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\n\tDeny from all\n</IfModule>\n" ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
 			}
 			if ( ! file_exists( $base . '/index.php' ) ) {
@@ -350,6 +356,132 @@ if ( ! class_exists( 'WPFactory_WC_STS_Files' ) ) :
 			$dirs['path']   = $dirs['basedir'] . $sub;
 			$dirs['url']    = $dirs['baseurl'] . $sub;
 			return $dirs;
+		}
+
+		/**
+		 * Unique identifier stored as the attachment's guid: says nothing about where the file is.
+		 *
+		 * @return string
+		 */
+		protected function get_neutral_guid() {
+			return home_url( '/?stsw_ticket_file=' . wp_generate_uuid4() );
+		}
+
+		/**
+		 * The guid of protected files is always the checked download link, also for files not secured yet.
+		 *
+		 * @param string $guid    Guid.
+		 * @param int    $post_id Post ID.
+		 *
+		 * @return string
+		 */
+		public function protected_guid( $guid, $post_id = 0 ) {
+			return $post_id && get_post_meta( $post_id, '_stsw_protected', true ) ? $this->get_protected_download_url( $post_id ) : $guid;
+		}
+
+		/**
+		 * Whether a post is a file of a ticket (protected, or from before 2.3).
+		 *
+		 * @param int $post_id Post ID.
+		 *
+		 * @return bool
+		 */
+		protected function is_ticket_file( $post_id ) {
+			if ( ! $post_id || 'attachment' !== get_post_type( $post_id ) ) {
+				return false;
+			}
+			return get_post_meta( $post_id, '_stsw_protected', true ) || get_post_meta( $post_id, '_stsw_ticket_file', true ) || 'stsw_tickets' === get_post_type( (int) wp_get_post_parent_id( $post_id ) );
+		}
+
+		/**
+		 * Ticket files have no attachment page, feed or embed.
+		 */
+		public function block_attachment_views() {
+			$id = is_attachment() ? (int) get_queried_object_id() : 0;
+			foreach ( array( 'attachment_id', 'p', 'page_id' ) as $name ) {
+				$id = $id ? $id : absint( get_query_var( $name ) );
+			}
+			if ( $this->is_ticket_file( $id ) ) {
+				nocache_headers();
+				wp_die( esc_html__( 'File not found.', 'support-ticket-system-for-woocommerce' ), '', array( 'response' => 404 ) );
+			}
+		}
+
+		/**
+		 * Secures ticket files saved by versions before 4.1.3, in batches, once per plugin version.
+		 *
+		 * Those files were open to feeds and attachment pages, and their guid was the direct URL. They become private and
+		 * get a neutral guid. Protected files also move to a new random path, so an address read earlier stops working.
+		 */
+		public function maybe_secure_stored_files() {
+			global $wpdb;
+			if ( WPFACTORY_WC_STS_VERSION === get_option( 'wpfactory_wc_sts_files_secured' ) ) {
+				return;
+			}
+			$batch = 200;
+			$ids   = $wpdb->get_col( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
+				$wpdb->prepare(
+					"SELECT DISTINCT a.ID FROM {$wpdb->posts} a LEFT JOIN {$wpdb->posts} t ON t.ID = a.post_parent AND t.post_type = 'stsw_tickets' LEFT JOIN {$wpdb->postmeta} m ON m.post_id = a.ID AND m.meta_key IN ( '_stsw_protected', '_stsw_ticket_file' ) WHERE a.post_type = 'attachment' AND a.post_status = 'inherit' AND ( t.ID IS NOT NULL OR m.meta_id IS NOT NULL ) LIMIT %d",
+					$batch
+				)
+			);
+			foreach ( $ids as $id ) {
+				$id        = (int) $id;
+				$protected = (bool) get_post_meta( $id, '_stsw_protected', true );
+				$data      = array( 'post_status' => 'private' );
+				if ( $protected ) {
+					$data['guid'] = $this->get_neutral_guid();
+				}
+				// The status in the WHERE part lets only one of two simultaneous requests go on with a file.
+				$claimed = $wpdb->update( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
+					$wpdb->posts,
+					$data,
+					array(
+						'ID'          => $id,
+						'post_status' => 'inherit',
+					)
+				);
+				clean_post_cache( $id );
+				if ( $claimed && $protected ) {
+					$this->move_to_new_path( $id );
+				}
+			}
+			if ( count( $ids ) < $batch && '' === $wpdb->last_error ) {
+				update_option( 'wpfactory_wc_sts_files_secured', WPFACTORY_WC_STS_VERSION, true );
+			}
+		}
+
+		/**
+		 * Moves a protected file to a new random folder and name. The file stays where it is when that fails.
+		 *
+		 * @param int $attachment_id Attachment ID.
+		 */
+		protected function move_to_new_path( $attachment_id ) {
+			$old     = (string) get_attached_file( $attachment_id, true );
+			$uploads = wp_upload_dir( null, false );
+			$base    = trailingslashit( wp_normalize_path( $uploads['basedir'] ) ) . 'stsw-tickets/';
+			if ( '' === $old || 0 !== strpos( wp_normalize_path( $old ), $base ) || ! is_file( $old ) ) {
+				return;
+			}
+			$dirs = $this->protected_upload_dir( $uploads );
+			if ( ! wp_mkdir_p( $dirs['path'] ) ) {
+				return;
+			}
+			$name = sanitize_file_name( (string) get_post_meta( $attachment_id, '_stsw_original_name', true ) );
+			$name = '' !== $name ? $name : 'file.' . pathinfo( $old, PATHINFO_EXTENSION );
+			$new  = $dirs['path'] . '/' . strtolower( wp_generate_password( 16, false, false ) ) . '-' . $name;
+			// phpcs:disable WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.WP.AlternativeFunctions.rename_rename, WordPress.WP.AlternativeFunctions.file_system_operations_rmdir -- same folder tree; a failure keeps the old path.
+			if ( ! @rename( $old, $new ) ) {
+				@rmdir( $dirs['path'] );
+				return;
+			}
+			if ( ! update_attached_file( $attachment_id, $new ) ) {
+				@rename( $new, $old );
+				@rmdir( $dirs['path'] );
+				return;
+			}
+			@rmdir( dirname( $old ) ); // Only when empty.
+			// phpcs:enable
 		}
 
 		/**
