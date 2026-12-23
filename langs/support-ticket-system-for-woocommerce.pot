@@ -2,12 +2,12 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center 4.1.2\n"
+"Project-Id-Version: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center 4.1.3\n"
 "Report-Msgid-Bugs-To: https://wpfactory.com/\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-21T19:18:34+00:00\n"
+"POT-Creation-Date: 2026-12-23T12:56:38+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: support-ticket-system-for-woocommerce\n"
@@ -1458,48 +1458,49 @@ msgid "Reasons"
 msgstr ""
 
 #. translators: 1: number of files, 2: file types, 3: maximum size.
-#: includes/class-wpfactory-wc-sts-files.php:139
+#: includes/class-wpfactory-wc-sts-files.php:142
 msgid "Up to %1$d files: %2$s, %3$s each at most."
 msgstr ""
 
 #. translators: %d: maximum number of files.
-#: includes/class-wpfactory-wc-sts-files.php:191
-#: includes/class-wpfactory-wc-sts-files.php:271
+#: includes/class-wpfactory-wc-sts-files.php:194
+#: includes/class-wpfactory-wc-sts-files.php:275
 msgid "Only %d files can be attached; the others were not saved."
 msgstr ""
 
 #. translators: %s: file name.
-#: includes/class-wpfactory-wc-sts-files.php:197
-#: includes/class-wpfactory-wc-sts-files.php:277
+#: includes/class-wpfactory-wc-sts-files.php:200
+#: includes/class-wpfactory-wc-sts-files.php:281
 msgid "%s: this file type is not allowed."
 msgstr ""
 
 #. translators: 1: file name, 2: maximum size.
-#: includes/class-wpfactory-wc-sts-files.php:202
-#: includes/class-wpfactory-wc-sts-files.php:282
+#: includes/class-wpfactory-wc-sts-files.php:205
+#: includes/class-wpfactory-wc-sts-files.php:286
 msgid "%1$s is larger than %2$s."
 msgstr ""
 
 #. translators: %s: file name.
-#: includes/class-wpfactory-wc-sts-files.php:219
-#: includes/class-wpfactory-wc-sts-files.php:304
+#: includes/class-wpfactory-wc-sts-files.php:222
+#: includes/class-wpfactory-wc-sts-files.php:308
 msgid "%s could not be uploaded."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-files.php:434
-#: includes/class-wpfactory-wc-sts-files.php:449
+#: includes/class-wpfactory-wc-sts-files.php:406
+#: includes/class-wpfactory-wc-sts-files.php:566
+#: includes/class-wpfactory-wc-sts-files.php:581
 msgid "File not found."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-files.php:444
+#: includes/class-wpfactory-wc-sts-files.php:576
 msgid "You do not have access to this file."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-files.php:507
+#: includes/class-wpfactory-wc-sts-files.php:639
 msgid "Hide ticket files from the Media Library"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-files.php:508
+#: includes/class-wpfactory-wc-sts-files.php:640
 msgid "Files customers attach never show in Media. This also hides files from tickets created before version 2.3, which were stored as normal media."
 msgstr ""
 

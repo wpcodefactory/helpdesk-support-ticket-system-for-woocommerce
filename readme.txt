@@ -4,7 +4,7 @@ Tags: helpdesk, support ticket, customer support, live chat, knowledge base
 Requires at least: 6.2
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 4.1.2
+Stable tag: 4.1.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -113,6 +113,9 @@ Please report security bugs found in the source code of the plugin through the [
 5. The setup wizard.
 
 == Changelog ==
+
+= 4.1.3 - 23/12/2026 =
+* Fix - Security: files attached to tickets can no longer be found through the site's attachment feeds and pages. Existing files are secured after the update. Reported by Patchstack.
 
 = 4.1.2 - 21/12/2026 =
 * Fix - Security: the Help center and Ask form blocks no longer run shortcodes typed by visitors (for example in a failed login username). Reported by Patchstack.
