@@ -374,7 +374,7 @@ if ( ! class_exists( 'WPFactory_WC_STS_Teamwork' ) ) :
 				$rows[]   = array_map(
 					array( __CLASS__, 'cell' ),
 					array(
-						$id,
+						$core->get_ticket_number( $id ),
 						html_entity_decode( get_the_title( $id ), ENT_QUOTES, 'UTF-8' ),
 						$status ? $status->name : '',
 						$priority ? $priority->name : '',

@@ -134,7 +134,7 @@ if ( ! class_exists( 'WPFactory_WC_STS_Privacy' ) ) :
 				$data  = array(
 					array(
 						'name'  => __( 'Ticket number', 'support-ticket-system-for-woocommerce' ),
-						'value' => (string) $id,
+						'value' => $core->get_ticket_number( $id ),
 					),
 					array(
 						'name'  => __( 'Title', 'support-ticket-system-for-woocommerce' ),

@@ -559,6 +559,13 @@ body.wpf-hd-screen #wpfooter {
 	color: var(--ink);
 }
 
+.hd-app .chip-dot {
+	flex: none;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+}
+
 .hd-app .chip-neutral {
 	background: var(--neutral-soft);
 	color: var(--ink);

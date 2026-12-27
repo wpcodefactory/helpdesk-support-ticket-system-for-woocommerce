@@ -414,7 +414,7 @@ if ( ! class_exists( 'WPFactory_WC_STS_UI' ) ) :
 		}
 
 		/**
-		 * Priority chip: the merchant's colour, or the design colours for Low, Normal and High.
+		 * Priority chip, with the merchant's colour as a dot.
 		 *
 		 * @param WP_Term|null $term Priority.
 		 *
@@ -430,7 +430,9 @@ if ( ! class_exists( 'WPFactory_WC_STS_UI' ) ) :
 				'normal' => 'neutral',
 				'low'    => 'info',
 			);
-			return self::chip( $term->name, $tones[ $term->slug ] ?? 'neutral' );
+			$chip  = self::chip( $term->name, $tones[ $term->slug ] ?? 'neutral' );
+			$color = sanitize_hex_color( (string) get_term_meta( $term->term_id, WPFactory_WC_STS_Inc::META_COLOR, true ) );
+			return $color ? substr_replace( $chip, '<span class="chip-dot" style="background:' . esc_attr( $color ) . '" aria-hidden="true"></span>', strpos( $chip, '>' ) + 1, 0 ) : $chip;
 		}
 
 		/**

@@ -383,7 +383,7 @@ if ( ! class_exists( 'WPFactory_WC_STS_Credits' ) ) :
 			$core    = WPFactory_WC_STS_Inc::get_main_instance();
 			$contact = $core->get_ticket_contact( $ticket_id );
 			$lines   = array();
-			$lines[] = sprintf( 'Ticket #%1$d: %2$s', $ticket_id, get_the_title( $ticket_id ) );
+			$lines[] = sprintf( 'Ticket #%1$s: %2$s', $core->get_ticket_number( $ticket_id ), get_the_title( $ticket_id ) );
 			$lines[] = 'Customer: ' . $contact['display_name'];
 			$order   = ( $core->get_ticket_order_id( $ticket_id ) && function_exists( 'wc_get_order' ) ) ? wc_get_order( $core->get_ticket_order_id( $ticket_id ) ) : false;
 			if ( $order ) {
