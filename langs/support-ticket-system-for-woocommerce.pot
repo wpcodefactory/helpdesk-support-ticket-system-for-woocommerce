@@ -2,12 +2,12 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center 4.1.3\n"
+"Project-Id-Version: AI Helpdesk for WooCommerce: Support Tickets, Live Chat & Help Center 4.1.4\n"
 "Report-Msgid-Bugs-To: https://wpfactory.com/\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-23T12:56:38+00:00\n"
+"POT-Creation-Date: 2026-12-28T06:19:29+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: support-ticket-system-for-woocommerce\n"
@@ -63,7 +63,7 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-admin.php:210
 #: includes/class-wpfactory-wc-sts-privacy.php:152
-#: includes/class-wpfactory-wc-sts-ui.php:972
+#: includes/class-wpfactory-wc-sts-ui.php:974
 #: templates/chat-widget.php:34
 #: templates/ticket-new.php:123
 msgid "Message"
@@ -81,8 +81,8 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-inbox.php:885
 #: includes/class-wpfactory-wc-sts-inbox.php:1148
 #: includes/class-wpfactory-wc-sts-ui.php:234
-#: includes/class-wpfactory-wc-sts-ui.php:752
-#: includes/class-wpfactory-wc-sts-ui.php:1028
+#: includes/class-wpfactory-wc-sts-ui.php:754
+#: includes/class-wpfactory-wc-sts-ui.php:1030
 msgid "Delete"
 msgstr ""
 
@@ -172,16 +172,16 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-lifecycle.php:319
 #: includes/class-wpfactory-wc-sts-teamwork.php:293
 #: includes/class-wpfactory-wc-sts-teamwork.php:402
-#: includes/class-wpfactory-wc-sts-ui.php:824
-#: includes/class-wpfactory-wc-sts-ui.php:1046
-#: includes/class-wpfactory-wc-sts-ui.php:1257
-#: includes/class-wpfactory-wc-sts-ui.php:1498
+#: includes/class-wpfactory-wc-sts-ui.php:826
+#: includes/class-wpfactory-wc-sts-ui.php:1048
+#: includes/class-wpfactory-wc-sts-ui.php:1259
+#: includes/class-wpfactory-wc-sts-ui.php:1500
 msgid "You are not allowed to do this."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-admin.php:441
 #: includes/class-wpfactory-wc-sts-privacy.php:140
-#: includes/class-wpfactory-wc-sts-ui.php:967
+#: includes/class-wpfactory-wc-sts-ui.php:969
 msgid "Title"
 msgstr ""
 
@@ -238,7 +238,7 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-admin.php:559
 #: includes/class-wpfactory-wc-sts-admin.php:570
 #: includes/class-wpfactory-wc-sts-admin.php:644
-#: includes/class-wpfactory-wc-sts-ui.php:774
+#: includes/class-wpfactory-wc-sts-ui.php:776
 msgid "Color"
 msgstr ""
 
@@ -250,8 +250,8 @@ msgstr ""
 #. translators: %s: number of saved replies.
 #: includes/class-wpfactory-wc-sts-canned.php:69
 #: includes/class-wpfactory-wc-sts-ui.php:156
-#: includes/class-wpfactory-wc-sts-ui.php:955
-#: includes/class-wpfactory-wc-sts-ui.php:993
+#: includes/class-wpfactory-wc-sts-ui.php:957
+#: includes/class-wpfactory-wc-sts-ui.php:995
 msgid "Saved replies"
 msgstr ""
 
@@ -266,7 +266,7 @@ msgid "Add saved reply"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-canned.php:73
-#: includes/class-wpfactory-wc-sts-ui.php:960
+#: includes/class-wpfactory-wc-sts-ui.php:962
 msgid "Edit saved reply"
 msgstr ""
 
@@ -275,7 +275,7 @@ msgid "No saved replies yet."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-canned.php:75
-#: includes/class-wpfactory-wc-sts-ui.php:1005
+#: includes/class-wpfactory-wc-sts-ui.php:1007
 msgid "Search saved replies"
 msgstr ""
 
@@ -444,7 +444,7 @@ msgstr ""
 #. translators: %d: number of free credits.
 #: includes/class-wpfactory-wc-sts-credits.php:127
 #: includes/class-wpfactory-wc-sts-dashboard.php:328
-#: includes/class-wpfactory-wc-sts-ui.php:1484
+#: includes/class-wpfactory-wc-sts-ui.php:1486
 msgid "Set up AI"
 msgstr ""
 
@@ -453,7 +453,7 @@ msgid "Hide"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-credits.php:157
-#: includes/class-wpfactory-wc-sts-ui.php:489
+#: includes/class-wpfactory-wc-sts-ui.php:491
 #: includes/class-wpfactory-wc-sts.php:184
 #: includes/class-wpfactory-wc-sts.php:185
 #: includes/class-wpfactory-wc-sts.php:195
@@ -1000,7 +1000,7 @@ msgstr ""
 #. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-dashboard.php:386
 #: includes/class-wpfactory-wc-sts-inbox.php:661
-#: includes/class-wpfactory-wc-sts-ui.php:506
+#: includes/class-wpfactory-wc-sts-ui.php:508
 msgid "%s ticket needs a reply"
 msgid_plural "%s tickets need a reply"
 msgstr[0] ""
@@ -1522,7 +1522,7 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-guard.php:122
 #: includes/class-wpfactory-wc-sts-kb.php:553
-#: includes/class-wpfactory-wc-sts-ui.php:549
+#: includes/class-wpfactory-wc-sts-ui.php:551
 msgid "Off"
 msgstr ""
 
@@ -1725,8 +1725,8 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-inc.php:1569
 #: includes/class-wpfactory-wc-sts-init.php:539
 #: includes/class-wpfactory-wc-sts-ui.php:176
-#: includes/class-wpfactory-wc-sts-ui.php:701
-#: includes/class-wpfactory-wc-sts-ui.php:1486
+#: includes/class-wpfactory-wc-sts-ui.php:703
+#: includes/class-wpfactory-wc-sts-ui.php:1488
 #: includes/class-wpfactory-wc-sts.php:146
 msgid "Settings"
 msgstr ""
@@ -1785,14 +1785,14 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-inbox.php:142
 #: includes/class-wpfactory-wc-sts-init.php:554
 #: includes/class-wpfactory-wc-sts-init.php:570
-#: includes/class-wpfactory-wc-sts-ui.php:807
+#: includes/class-wpfactory-wc-sts-ui.php:809
 msgid "Save changes"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:143
 #: includes/class-wpfactory-wc-sts-ui.php:232
-#: includes/class-wpfactory-wc-sts-ui.php:805
-#: includes/class-wpfactory-wc-sts-ui.php:986
+#: includes/class-wpfactory-wc-sts-ui.php:807
+#: includes/class-wpfactory-wc-sts-ui.php:988
 msgid "Cancel"
 msgstr ""
 
@@ -1955,7 +1955,7 @@ msgstr ""
 
 #. translators: %s: number of tickets.
 #: includes/class-wpfactory-wc-sts-inbox.php:642
-#: includes/class-wpfactory-wc-sts-ui.php:742
+#: includes/class-wpfactory-wc-sts-ui.php:744
 msgid "%s ticket"
 msgid_plural "%s tickets"
 msgstr[0] ""
@@ -2075,7 +2075,7 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:794
 #: includes/class-wpfactory-wc-sts-kb.php:465
-#: includes/class-wpfactory-wc-sts-ui.php:1030
+#: includes/class-wpfactory-wc-sts-ui.php:1032
 msgid "Show all"
 msgstr ""
 
@@ -2215,8 +2215,8 @@ msgstr ""
 #: includes/class-wpfactory-wc-sts-inbox.php:1147
 #: includes/class-wpfactory-wc-sts-init.php:947
 #: includes/class-wpfactory-wc-sts-kb.php:463
-#: includes/class-wpfactory-wc-sts-ui.php:746
-#: includes/class-wpfactory-wc-sts-ui.php:1025
+#: includes/class-wpfactory-wc-sts-ui.php:748
+#: includes/class-wpfactory-wc-sts-ui.php:1027
 msgid "Edit"
 msgstr ""
 
@@ -2258,7 +2258,7 @@ msgid "Lifetime value"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:1388
-#: includes/class-wpfactory-wc-sts-ui.php:1375
+#: includes/class-wpfactory-wc-sts-ui.php:1377
 msgid "Orders"
 msgstr ""
 
@@ -2289,7 +2289,7 @@ msgid "Close the ticket"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:1435
-#: includes/class-wpfactory-wc-sts-ui.php:516
+#: includes/class-wpfactory-wc-sts-ui.php:518
 msgid "Search tickets"
 msgstr ""
 
@@ -2337,7 +2337,7 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inbox.php:1509
 #: includes/class-wpfactory-wc-sts-inbox.php:1513
-#: includes/class-wpfactory-wc-sts-ui.php:1120
+#: includes/class-wpfactory-wc-sts-ui.php:1122
 msgid "Done"
 msgstr ""
 
@@ -2424,9 +2424,9 @@ msgstr ""
 
 #. translators: %s: menu label.
 #: includes/class-wpfactory-wc-sts-inc.php:423
-#: includes/class-wpfactory-wc-sts-ui.php:1353
-#: includes/class-wpfactory-wc-sts-ui.php:1375
-#: includes/class-wpfactory-wc-sts-ui.php:1475
+#: includes/class-wpfactory-wc-sts-ui.php:1355
+#: includes/class-wpfactory-wc-sts-ui.php:1377
+#: includes/class-wpfactory-wc-sts-ui.php:1477
 msgid "Help"
 msgstr ""
 
@@ -2601,8 +2601,8 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-inc.php:1726
 #: includes/class-wpfactory-wc-sts-init.php:1217
-#: includes/class-wpfactory-wc-sts-ui.php:1357
-#: includes/class-wpfactory-wc-sts-ui.php:1376
+#: includes/class-wpfactory-wc-sts-ui.php:1359
+#: includes/class-wpfactory-wc-sts-ui.php:1378
 msgid "Get help"
 msgstr ""
 
@@ -2699,7 +2699,7 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:470
 #: includes/class-wpfactory-wc-sts-init.php:995
-#: includes/class-wpfactory-wc-sts-ui.php:703
+#: includes/class-wpfactory-wc-sts-ui.php:705
 msgid "Ticket fields"
 msgstr ""
 
@@ -2708,7 +2708,7 @@ msgid "Orders and channels"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:485
-#: includes/class-wpfactory-wc-sts-ui.php:797
+#: includes/class-wpfactory-wc-sts-ui.php:799
 msgid "Advanced"
 msgstr ""
 
@@ -2755,12 +2755,12 @@ msgid "Saved. Leave empty to keep it."
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:869
-#: includes/class-wpfactory-wc-sts-ui.php:1117
+#: includes/class-wpfactory-wc-sts-ui.php:1119
 msgid "Customer access"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:874
-#: includes/class-wpfactory-wc-sts-ui.php:1119
+#: includes/class-wpfactory-wc-sts-ui.php:1121
 #: templates/chat-widget.php:26
 msgid "Messages"
 msgstr ""
@@ -2874,20 +2874,20 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:997
 #: includes/class-wpfactory-wc-sts-init.php:1170
-#: includes/class-wpfactory-wc-sts-ui.php:654
+#: includes/class-wpfactory-wc-sts-ui.php:656
 msgid "Statuses"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:998
 #: includes/class-wpfactory-wc-sts-init.php:1171
-#: includes/class-wpfactory-wc-sts-ui.php:636
+#: includes/class-wpfactory-wc-sts-ui.php:638
 msgid "Priorities"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:999
 #: includes/class-wpfactory-wc-sts-init.php:1172
-#: includes/class-wpfactory-wc-sts-ui.php:645
-#: includes/class-wpfactory-wc-sts-ui.php:1411
+#: includes/class-wpfactory-wc-sts-ui.php:647
+#: includes/class-wpfactory-wc-sts-ui.php:1413
 msgid "Subjects"
 msgstr ""
 
@@ -2967,7 +2967,7 @@ msgid "Team targets"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:1211
-#: includes/class-wpfactory-wc-sts-ui.php:1352
+#: includes/class-wpfactory-wc-sts-ui.php:1354
 msgid "My Account menu label"
 msgstr ""
 
@@ -2976,12 +2976,12 @@ msgid "Order button label"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:1221
-#: includes/class-wpfactory-wc-sts-ui.php:1383
+#: includes/class-wpfactory-wc-sts-ui.php:1385
 msgid "Hide closed tickets from customers"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-init.php:1225
-#: includes/class-wpfactory-wc-sts-ui.php:1435
+#: includes/class-wpfactory-wc-sts-ui.php:1437
 msgid "Message after a customer opens a ticket"
 msgstr ""
 
@@ -3277,7 +3277,7 @@ msgid "Your help center address is"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-kb.php:433
-#: includes/class-wpfactory-wc-sts-ui.php:1479
+#: includes/class-wpfactory-wc-sts-ui.php:1481
 msgid "View page"
 msgstr ""
 
@@ -3316,8 +3316,8 @@ msgstr ""
 #. translators: %s: name.
 #. translators: %s: saved reply title.
 #: includes/class-wpfactory-wc-sts-kb.php:463
-#: includes/class-wpfactory-wc-sts-ui.php:746
-#: includes/class-wpfactory-wc-sts-ui.php:1025
+#: includes/class-wpfactory-wc-sts-ui.php:748
+#: includes/class-wpfactory-wc-sts-ui.php:1027
 msgid "Edit %s"
 msgstr ""
 
@@ -3361,7 +3361,7 @@ msgid "Payment methods"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-kb.php:557
-#: includes/class-wpfactory-wc-sts-ui.php:549
+#: includes/class-wpfactory-wc-sts-ui.php:551
 msgid "On"
 msgstr ""
 
@@ -3680,7 +3680,7 @@ msgid "Tracking"
 msgstr ""
 
 #: includes/class-wpfactory-wc-sts-ui.php:154
-#: includes/class-wpfactory-wc-sts-ui.php:1375
+#: includes/class-wpfactory-wc-sts-ui.php:1377
 #: includes/class-wpfactory-wc-sts.php:206
 #: includes/class-wpfactory-wc-sts.php:207
 msgid "Dashboard"
@@ -3704,7 +3704,7 @@ msgstr ""
 
 #. translators: 1: step, 2: steps.
 #: includes/class-wpfactory-wc-sts-ui.php:231
-#: includes/class-wpfactory-wc-sts-ui.php:1309
+#: includes/class-wpfactory-wc-sts-ui.php:1311
 #: templates/guest-lookup.php:39
 msgid "Continue"
 msgstr ""
@@ -3741,168 +3741,168 @@ msgstr ""
 msgid "The AI did not answer. Try again in a moment."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:497
+#: includes/class-wpfactory-wc-sts-ui.php:499
 msgid "Helpdesk sections"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:517
+#: includes/class-wpfactory-wc-sts-ui.php:519
 msgid "Search name, email or #number"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:637
+#: includes/class-wpfactory-wc-sts-ui.php:639
 msgid "Use priorities to decide what your team answers first. Drag to set the order they appear in the ticket screen."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:638
+#: includes/class-wpfactory-wc-sts-ui.php:640
 msgid "Add priority"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:639
+#: includes/class-wpfactory-wc-sts-ui.php:641
 msgid "Edit priority"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:640
+#: includes/class-wpfactory-wc-sts-ui.php:642
 msgid "e.g. Urgent"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:646
+#: includes/class-wpfactory-wc-sts-ui.php:648
 msgid "Customers pick a subject when they open a ticket. A subject can send its tickets to one team member."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:647
+#: includes/class-wpfactory-wc-sts-ui.php:649
 msgid "Add subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:648
+#: includes/class-wpfactory-wc-sts-ui.php:650
 msgid "Edit subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:649
+#: includes/class-wpfactory-wc-sts-ui.php:651
 msgid "e.g. Returns and exchanges"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:655
+#: includes/class-wpfactory-wc-sts-ui.php:657
 msgid "Open, In Progress and Closed drive the inbox; you can rename them or add your own."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:656
+#: includes/class-wpfactory-wc-sts-ui.php:658
 msgid "Add status"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:657
+#: includes/class-wpfactory-wc-sts-ui.php:659
 msgid "Edit status"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:658
+#: includes/class-wpfactory-wc-sts-ui.php:660
 msgid "e.g. Waiting on supplier"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:681
+#: includes/class-wpfactory-wc-sts-ui.php:683
 msgid "Orange"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:682
+#: includes/class-wpfactory-wc-sts-ui.php:684
 msgid "Red"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:683
+#: includes/class-wpfactory-wc-sts-ui.php:685
 msgid "Yellow"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:684
+#: includes/class-wpfactory-wc-sts-ui.php:686
 msgid "Green"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:685
+#: includes/class-wpfactory-wc-sts-ui.php:687
 msgid "Teal"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:686
+#: includes/class-wpfactory-wc-sts-ui.php:688
 msgid "Blue"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:687
+#: includes/class-wpfactory-wc-sts-ui.php:689
 msgid "Purple"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:688
+#: includes/class-wpfactory-wc-sts-ui.php:690
 msgid "Gray"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:692
+#: includes/class-wpfactory-wc-sts-ui.php:694
 msgid "Saved."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:693
+#: includes/class-wpfactory-wc-sts-ui.php:695
 msgid "Deleted."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:694
+#: includes/class-wpfactory-wc-sts-ui.php:696
 msgid "That did not work. Check the name and try again."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:696
+#: includes/class-wpfactory-wc-sts-ui.php:698
 msgid "All ticket fields"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:714
+#: includes/class-wpfactory-wc-sts-ui.php:716
 msgid "Drag to change the order"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:720
+#: includes/class-wpfactory-wc-sts-ui.php:722
 msgid "Nothing here yet."
 msgstr ""
 
 #. translators: %s: name.
-#: includes/class-wpfactory-wc-sts-ui.php:726
+#: includes/class-wpfactory-wc-sts-ui.php:728
 msgid "Move %s. Use the arrow keys."
 msgstr ""
 
 #. translators: %s: name.
 #. translators: %s: saved reply title.
-#: includes/class-wpfactory-wc-sts-ui.php:752
-#: includes/class-wpfactory-wc-sts-ui.php:1028
+#: includes/class-wpfactory-wc-sts-ui.php:754
+#: includes/class-wpfactory-wc-sts-ui.php:1030
 msgid "Delete %s"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:769
+#: includes/class-wpfactory-wc-sts-ui.php:771
 #: includes/class-wpfactory-wc-sts-upgrade.php:425
 msgid "Name"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:783
+#: includes/class-wpfactory-wc-sts-ui.php:785
 msgid "Shown as a dot and chip on every ticket."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:788
+#: includes/class-wpfactory-wc-sts-ui.php:790
 msgid "Send tickets with this subject to"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:789
+#: includes/class-wpfactory-wc-sts-ui.php:791
 msgid "Nobody in particular"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:793
+#: includes/class-wpfactory-wc-sts-ui.php:795
 msgid "Description"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:793
+#: includes/class-wpfactory-wc-sts-ui.php:795
 msgid "(optional)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:799
+#: includes/class-wpfactory-wc-sts-ui.php:801
 msgid "Slug"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:800
+#: includes/class-wpfactory-wc-sts-ui.php:802
 msgid "Created from the name"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:907
+#: includes/class-wpfactory-wc-sts-ui.php:909
 msgid "Order status update"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:907
+#: includes/class-wpfactory-wc-sts-ui.php:909
 msgid "Hi {customer_first_name},\n\"
 "\n\"
 "Thanks for your patience. Your order #{order_number} is on its way and you will get the tracking details by email.\n\"
@@ -3910,11 +3910,11 @@ msgid "Hi {customer_first_name},\n\"
 "The {store_name} team"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:908
+#: includes/class-wpfactory-wc-sts-ui.php:910
 msgid "Return instructions"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:908
+#: includes/class-wpfactory-wc-sts-ui.php:910
 msgid "Hi {customer_first_name},\n\"
 "\n\"
 "We are sorry the item did not work out. Please send it back in its original packaging and reply here with the tracking number. We will take it from there.\n\"
@@ -3922,11 +3922,11 @@ msgid "Hi {customer_first_name},\n\"
 "The {store_name} team"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:909
+#: includes/class-wpfactory-wc-sts-ui.php:911
 msgid "Thanks for your patience"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:909
+#: includes/class-wpfactory-wc-sts-ui.php:911
 msgid "Hi {customer_first_name},\n\"
 "\n\"
 "Thank you for your patience while we look into ticket #{ticket_number}. We will update you here as soon as we know more.\n\"
@@ -3934,310 +3934,310 @@ msgid "Hi {customer_first_name},\n\"
 "The {store_name} team"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:920
+#: includes/class-wpfactory-wc-sts-ui.php:922
 msgid "Customer first name. With a fallback: {customer_first_name|there}"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:921
+#: includes/class-wpfactory-wc-sts-ui.php:923
 msgid "Order linked to the ticket"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:922
+#: includes/class-wpfactory-wc-sts-ui.php:924
 msgid "Ticket number with prefix"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:923
+#: includes/class-wpfactory-wc-sts-ui.php:925
 msgid "Your store name"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:946
-#: includes/class-wpfactory-wc-sts-ui.php:960
+#: includes/class-wpfactory-wc-sts-ui.php:948
+#: includes/class-wpfactory-wc-sts-ui.php:962
 msgid "New saved reply"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:949
+#: includes/class-wpfactory-wc-sts-ui.php:951
 msgid "Saved reply saved."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:951
+#: includes/class-wpfactory-wc-sts-ui.php:953
 msgid "Saved reply deleted."
 msgstr ""
 
 #. translators: %s: number of saved replies.
-#: includes/class-wpfactory-wc-sts-ui.php:954
+#: includes/class-wpfactory-wc-sts-ui.php:956
 msgid "%s saved reply"
 msgid_plural "%s saved replies"
 msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: number of saved replies.
-#: includes/class-wpfactory-wc-sts-ui.php:954
-#: includes/class-wpfactory-wc-sts-ui.php:995
+#: includes/class-wpfactory-wc-sts-ui.php:956
+#: includes/class-wpfactory-wc-sts-ui.php:997
 msgid "No saved replies yet"
 msgstr ""
 
 #. translators: %s: number of saved replies.
-#: includes/class-wpfactory-wc-sts-ui.php:955
+#: includes/class-wpfactory-wc-sts-ui.php:957
 msgid "Answers you send often. Insert them from any ticket with one click; placeholders fill in for each customer."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:968
+#: includes/class-wpfactory-wc-sts-ui.php:970
 msgid "e.g. Return instructions"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:969
+#: includes/class-wpfactory-wc-sts-ui.php:971
 msgid "Only your team sees the title. Use one you can find fast."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:976
+#: includes/class-wpfactory-wc-sts-ui.php:978
 msgid "Insert customer details"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:982
+#: includes/class-wpfactory-wc-sts-ui.php:984
 msgid "Replaced with the ticket's details when you insert the reply."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:987
+#: includes/class-wpfactory-wc-sts-ui.php:989
 msgid "Save reply"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:995
+#: includes/class-wpfactory-wc-sts-ui.php:997
 msgid "Start with one of these common answers, or write your own."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1030
+#: includes/class-wpfactory-wc-sts-ui.php:1032
 msgid "No saved replies match your search"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1033
+#: includes/class-wpfactory-wc-sts-ui.php:1035
 msgid "Placeholders"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1106
-#: includes/class-wpfactory-wc-sts-ui.php:1275
-#: includes/class-wpfactory-wc-sts-ui.php:1282
+#: includes/class-wpfactory-wc-sts-ui.php:1108
+#: includes/class-wpfactory-wc-sts-ui.php:1277
+#: includes/class-wpfactory-wc-sts-ui.php:1284
 msgid "Helpdesk setup"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1116
+#: includes/class-wpfactory-wc-sts-ui.php:1118
 msgid "Welcome"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1118
+#: includes/class-wpfactory-wc-sts-ui.php:1120
 msgid "Ticket subjects"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1161
+#: includes/class-wpfactory-wc-sts-ui.php:1163
 #: templates/ticket-list.php:24
 msgid "Support"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1225
+#: includes/class-wpfactory-wc-sts-ui.php:1227
 msgid "Support page"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1226
-#: includes/class-wpfactory-wc-sts-ui.php:1363
+#: includes/class-wpfactory-wc-sts-ui.php:1228
+#: includes/class-wpfactory-wc-sts-ui.php:1365
 msgid "None: customers use My Account"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1227
+#: includes/class-wpfactory-wc-sts-ui.php:1229
 msgid "Optional page where customers open and follow tickets, besides My Account. The support form is added to the page you choose; the rest of the page stays as it is."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1239
+#: includes/class-wpfactory-wc-sts-ui.php:1241
 msgid "Order issue"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1240
+#: includes/class-wpfactory-wc-sts-ui.php:1242
 msgid "Returns and exchanges"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1241
+#: includes/class-wpfactory-wc-sts-ui.php:1243
 msgid "Shipping and delivery"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1242
+#: includes/class-wpfactory-wc-sts-ui.php:1244
 msgid "Billing and invoices"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1243
+#: includes/class-wpfactory-wc-sts-ui.php:1245
 msgid "Product question"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1244
+#: includes/class-wpfactory-wc-sts-ui.php:1246
 msgid "Account and login"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1279
+#: includes/class-wpfactory-wc-sts-ui.php:1281
 msgid "Skip to the step"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1285
+#: includes/class-wpfactory-wc-sts-ui.php:1287
 msgid "Skip, I'll set it up later"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1289
+#: includes/class-wpfactory-wc-sts-ui.php:1291
 msgid "Setup steps"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1291
+#: includes/class-wpfactory-wc-sts-ui.php:1293
 #: templates/order-tracking.php:55
 msgid "(done)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1301
+#: includes/class-wpfactory-wc-sts-ui.php:1303
 #: templates/ticket-new.php:147
 msgid "Back"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1306
+#: includes/class-wpfactory-wc-sts-ui.php:1308
 msgid "Open the dashboard"
 msgstr ""
 
 #. translators: 1: step, 2: steps.
-#: includes/class-wpfactory-wc-sts-ui.php:1308
+#: includes/class-wpfactory-wc-sts-ui.php:1310
 msgid "Step %1$d of %2$d"
 msgstr ""
 
 #. translators: 1: step, 2: steps.
-#: includes/class-wpfactory-wc-sts-ui.php:1309
+#: includes/class-wpfactory-wc-sts-ui.php:1311
 msgid "Get started"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1330
+#: includes/class-wpfactory-wc-sts-ui.php:1332
 msgid "Let's set up support for your store"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1330
+#: includes/class-wpfactory-wc-sts-ui.php:1332
 msgid "Four quick steps. You can change everything later in Settings."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1332
+#: includes/class-wpfactory-wc-sts-ui.php:1334
 msgid "Help from My Account"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1332
+#: includes/class-wpfactory-wc-sts-ui.php:1334
 msgid "Customers open tickets from their account or straight from an order."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1333
+#: includes/class-wpfactory-wc-sts-ui.php:1335
 msgid "Orders next to every ticket"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1333
+#: includes/class-wpfactory-wc-sts-ui.php:1335
 msgid "See the order and the customer without leaving the conversation."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1334
+#: includes/class-wpfactory-wc-sts-ui.php:1336
 msgid "One inbox for your team"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1334
+#: includes/class-wpfactory-wc-sts-ui.php:1336
 msgid "Priorities, assignees, private notes and saved replies."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1347
+#: includes/class-wpfactory-wc-sts-ui.php:1349
 msgid "Where customers ask for help"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1348
+#: includes/class-wpfactory-wc-sts-ui.php:1350
 msgid "These labels appear in your store's My Account area."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1356
+#: includes/class-wpfactory-wc-sts-ui.php:1358
 msgid "Button on each order"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1360
+#: includes/class-wpfactory-wc-sts-ui.php:1362
 msgid "Support page (optional)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1364
+#: includes/class-wpfactory-wc-sts-ui.php:1366
 msgid "Create a new \"Support\" page"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1369
+#: includes/class-wpfactory-wc-sts-ui.php:1371
 msgid "A page of your site where customers open and follow tickets too. We add the support form to it, so it is never empty; the rest of the page stays as it is."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1373
+#: includes/class-wpfactory-wc-sts-ui.php:1375
 msgid "Preview: your store"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1375
+#: includes/class-wpfactory-wc-sts-ui.php:1377
 msgid "Account details"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1376
+#: includes/class-wpfactory-wc-sts-ui.php:1378
 msgid "Order #1042"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1376
+#: includes/class-wpfactory-wc-sts-ui.php:1378
 msgid "2 items, Completed"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1378
+#: includes/class-wpfactory-wc-sts-ui.php:1380
 msgid "Your theme's colors and fonts apply on the live store."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1383
+#: includes/class-wpfactory-wc-sts-ui.php:1385
 msgid "Keeps their support list short and current."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1408
+#: includes/class-wpfactory-wc-sts-ui.php:1410
 msgid "What do customers usually contact you about?"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1409
+#: includes/class-wpfactory-wc-sts-ui.php:1411
 msgid "Customers pick one of these subjects when they open a ticket. Choose the ones that fit your store."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1417
+#: includes/class-wpfactory-wc-sts-ui.php:1419
 msgid "Add your own subject"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1418
+#: includes/class-wpfactory-wc-sts-ui.php:1420
 msgid "Add your own, e.g. Custom orders"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1427
+#: includes/class-wpfactory-wc-sts-ui.php:1429
 msgid "Email me about new tickets and customer replies"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1427
+#: includes/class-wpfactory-wc-sts-ui.php:1429
 msgid "More options under Settings, Emails."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1428
+#: includes/class-wpfactory-wc-sts-ui.php:1430
 msgid "Email customers when you reply"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1428
+#: includes/class-wpfactory-wc-sts-ui.php:1430
 msgid "They also get a confirmation when they open a ticket."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1432
+#: includes/class-wpfactory-wc-sts-ui.php:1434
 msgid "Messages and alerts"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1433
+#: includes/class-wpfactory-wc-sts-ui.php:1435
 msgid "What customers see after they write, and how your team hears about it."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1436
+#: includes/class-wpfactory-wc-sts-ui.php:1438
 msgid "Thanks for reaching out. We have received your request and will get back to you soon."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1437
+#: includes/class-wpfactory-wc-sts-ui.php:1439
 msgid "Only promise a reply time your team can keep."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1440
+#: includes/class-wpfactory-wc-sts-ui.php:1442
 msgid "Send new ticket alerts to"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1470
+#: includes/class-wpfactory-wc-sts-ui.php:1472
 #: includes/class-wpfactory-wc-sts-upgrade.php:120
 #: includes/class-wpfactory-wc-sts-upgrade.php:401
 #: includes/class-wpfactory-wc-sts-upgrade.php:413
@@ -4246,68 +4246,68 @@ msgstr ""
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1473
+#: includes/class-wpfactory-wc-sts-ui.php:1475
 msgid "All set"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1474
+#: includes/class-wpfactory-wc-sts-ui.php:1476
 msgid "Your helpdesk is live"
 msgstr ""
 
 #. translators: %s: menu label.
-#: includes/class-wpfactory-wc-sts-ui.php:1475
+#: includes/class-wpfactory-wc-sts-ui.php:1477
 msgid "Customers can now open tickets from My Account under \"%s\"."
 msgstr ""
 
 #. translators: %s: menu label.
-#: includes/class-wpfactory-wc-sts-ui.php:1477
+#: includes/class-wpfactory-wc-sts-ui.php:1479
 msgid "Next steps"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1479
+#: includes/class-wpfactory-wc-sts-ui.php:1481
 msgid "Your support page"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1481
+#: includes/class-wpfactory-wc-sts-ui.php:1483
 msgid "Open a test ticket"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1481
+#: includes/class-wpfactory-wc-sts-ui.php:1483
 msgid "See what your customers see."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1481
+#: includes/class-wpfactory-wc-sts-ui.php:1483
 msgid "Open store"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1482
+#: includes/class-wpfactory-wc-sts-ui.php:1484
 msgid "Save your first saved reply"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1482
+#: includes/class-wpfactory-wc-sts-ui.php:1484
 msgid "Answer common questions in one click."
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1482
+#: includes/class-wpfactory-wc-sts-ui.php:1484
 msgid "Add reply"
 msgstr ""
 
-#: includes/class-wpfactory-wc-sts-ui.php:1484
+#: includes/class-wpfactory-wc-sts-ui.php:1486
 msgid "Turn on AI replies"
 msgstr ""
 
 #. translators: %d: number of free credits.
-#: includes/class-wpfactory-wc-sts-ui.php:1484
+#: includes/class-wpfactory-wc-sts-ui.php:1486
 msgid "Draft replies and summaries with AI. A free WPFactory AI account gets %d free credits a month."
 msgstr ""
 
 #. translators: %d: number of free credits.
-#: includes/class-wpfactory-wc-sts-ui.php:1486
+#: includes/class-wpfactory-wc-sts-ui.php:1488
 msgid "Review all settings"
 msgstr ""
 
 #. translators: %d: number of free credits.
-#: includes/class-wpfactory-wc-sts-ui.php:1486
+#: includes/class-wpfactory-wc-sts-ui.php:1488
 msgid "Assignment, notifications, ticket form and more."
 msgstr ""
 
